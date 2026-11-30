@@ -50,6 +50,10 @@
   (fijar o sacarlo) antes de que empiece ese juego; otro jugador prueba suerte en otro slot (ej. Jenkins en el G de Dončić); si supera al guardado, se le
   mueve al slot del guardado y se fija ahí, y si no, se fija al guardado. El slot de prueba vuelve a su dueño
   (Dončić el domingo). Así se gana una oportunidad extra sin arriesgar nada.
+- En esta liga los jugadores NO se congelan al empezar su partido (confirmado por Raymond, 29-nov-2026): se
+  pueden cambiar de slot o mandar a la banca aunque ya hayan jugado ese día; solo el LOCK los congela. Por eso
+  el mismo día se puede ver el score final de uno (ej. 6 PM) y, si fue bajo, meter en su slot a otro que juega
+  más tarde (ej. 9 PM); el score del primero se pierde al sacarlo. Usarlo como opción gratis el último día.
 - Free agents (pedido de Raymond, 13-nov-2026): SIEMPRE que pregunte si hay alguien bueno disponible, disparar
   el relay (workflow_dispatch) y esperar el snapshot nuevo ANTES de armar la lista; nunca usar un snapshot viejo.
   Los rosters cambian en minutos (Jalen Smith se lo llevaron entre dos corridas). Decir la hora del snapshot usado.
