@@ -1,5 +1,5 @@
 # Lesiones 2026-12-01 · Benchwarmers
-Cambios desde 2026-12-01T03:45:02Z (generado 2026-12-01T08:55:12Z)
+Cambios desde 2026-12-01T03:45:02Z (generado 2026-12-01T11:07:42Z)
 
 
 ## Mejoran o regresan
@@ -40,7 +40,7 @@ Cambios desde 2026-12-01T03:45:02Z (generado 2026-12-01T08:55:12Z)
     - pierde minutos: Kel'el Ware C/PF depth C2 · de Cooper Troopers · últimos: 38.8 (22m), 21.4 (20m), 55.1 (31m), 52.7 (29m)
 - Paul Reed DET (LIBRE): Out → Day-To-Day
     - pierde minutos: John Collins C/PF depth C1 · de LatinBet24 · últimos: 20.8 (26m), 28.1 (25m), 10.1 (24m), 43.3 (30m)
-    - pierde minutos: Isaiah Joe SF/SG depth SG2 · LIBRE · últimos: 30.8 (30m), 34.7 (27m), 37.4 (33m), 57.6 (31m)
+    - pierde minutos: Isaiah Joe SF/SG depth SG2 · de Boozer Beater · últimos: 30.8 (30m), 34.7 (27m), 37.4 (33m), 57.6 (31m)
     - pierde minutos: Kevin Huerter SF/SG depth SF2 · LIBRE · últimos: 29.7 (32m), 15.9 (24m), 20.9 (27m)
     - pierde minutos: Daniss Jenkins PG/SG depth SG1 · de White · últimos: 36.8 (35m), 23.9 (28m), 16.8 (34m), 11.8 (33m)
 - Aaron Gordon DEN (de Shalommeyer): Out → Day-To-Day
@@ -55,7 +55,7 @@ Cambios desde 2026-12-01T03:45:02Z (generado 2026-12-01T08:55:12Z)
     - pierde minutos: Zion Williamson PF/SF depth PF1 · de Shalommeyer · últimos: 41.9 (31m), 59.9 (38m)
 - Kevin Huerter DET (LIBRE): Out → Day-To-Day
     - pierde minutos: Duncan Robinson SF/SG depth SF1 · LIBRE · últimos: 16.4 (21m)
-    - pierde minutos: Isaiah Joe SF/SG depth SG2 · LIBRE · últimos: 30.8 (30m), 34.7 (27m), 37.4 (33m), 57.6 (31m)
+    - pierde minutos: Isaiah Joe SF/SG depth SG2 · de Boozer Beater · últimos: 30.8 (30m), 34.7 (27m), 37.4 (33m), 57.6 (31m)
     - pierde minutos: Daniss Jenkins PG/SG depth SG1 · de White · últimos: 36.8 (35m), 23.9 (28m), 16.8 (34m), 11.8 (33m)
     - pierde minutos: Paul Reed C/PF depth C2 · LIBRE · últimos: 19.7 (22m), 30.9 (23m), 28.3 (28m)
 - Caleb Martin DAL (LIBRE): Out → Day-To-Day
