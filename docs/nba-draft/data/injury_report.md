@@ -1,5 +1,5 @@
 # Lesiones 2026-12-02 · Benchwarmers
-Cambios desde 2026-12-02T07:29:49Z (generado 2026-12-02T15:33:20Z)
+Cambios desde 2026-12-02T07:29:49Z (generado 2026-12-02T17:46:01Z)
 
 
 ## Mejoran o regresan
