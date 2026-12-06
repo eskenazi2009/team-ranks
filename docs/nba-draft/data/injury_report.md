@@ -1,8 +1,10 @@
 # Lesiones 2026-12-06 · Benchwarmers
-Cambios desde 2026-12-06T00:51:07Z (generado 2026-12-06T18:27:50Z)
+Cambios desde 2026-12-06T00:51:07Z (generado 2026-12-06T21:11:53Z)
 
 ## Nuevas o agravadas
 - **Deandre Ayton** WAS C (LIBRE): Day-To-Day → **Out** · Illness · regreso est. 2026-12-10 (4 días, se pierde 1 juego, 1 de 1 esta semana). Ayton (illness) has been ruled out for Sunday's game against the Knicks.
+- **Giannis Antetokounmpo** MIA C/PF (de Magic Wonder Year): sano → **Day-To-Day** · Toe · regreso est. 2026-12-07 (1 días, se pierde 0 juegos, 0 de 0 esta semana). Soreness
+- **Egor Dëmin** BKN PG/SG (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-07 (1 días, se pierde 0 juegos, 0 de 0 esta semana). Demin (back) is listed as probable for Monday's game against the Bulls.
 - **Jaden McDaniels** MIN PF/SF (de Shalommeyer): sano → **Day-To-Day** · Illness · regreso est. 2026-12-06 (0 días, se pierde 0 juegos, 0 de 1 esta semana). McDaniels (illness) has been downgraded to questionable for Sunday's game against the Clippers.
 - **Paul Reed** DET C/PF (LIBRE): sano → **Day-To-Day** · Ankle · regreso est. 2026-12-10 (4 días, se pierde 0 juegos, 0 de 0 esta semana). Reed (ankle) did not return to Saturday's 117-103 loss to Boston. He finished with two points (1-3 FG), one rebound, two assists and one steal across 12 minutes.
 - **Meleek Thomas** CLE PG/SF/SG (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-06 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Thomas (illness) has been downgraded to questionable for Sunday's game against Orlando.
@@ -17,3 +19,4 @@ Cambios desde 2026-12-06T00:51:07Z (generado 2026-12-06T18:27:50Z)
 - Darius Garland LAC (de Shalommeyer): Day-To-Day → sano
 - Brandon Ingram LAC (de TIQUITI): Day-To-Day → sano
 - Rui Hachimura LAC (de Winning Time): Day-To-Day → sano
+- Tari Eason HOU (LIBRE): Day-To-Day → sano
