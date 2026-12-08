@@ -1,5 +1,5 @@
 # Lesiones 2026-12-08 · Benchwarmers
-Cambios desde 2026-12-08T02:54:07Z (generado 2026-12-08T19:23:55Z)
+Cambios desde 2026-12-08T02:54:07Z (generado 2026-12-08T21:40:50Z)
 
 ## Nuevas o agravadas
 - **Ty Jerome** MEM PG/SG (de Magic Wonder Year): Day-To-Day → **Out** · Hamstring · regreso est. 2026-12-11 (3 días, se pierde 1 juego, 1 de 2 esta semana). Strain
@@ -9,6 +9,8 @@ Cambios desde 2026-12-08T02:54:07Z (generado 2026-12-08T19:23:55Z)
     - Isaiah Stewart C/PF depth C2 · LIBRE · techo top5 43.1 · p90 30.1 · proy 25.5 · últimos: 17.4 (23m), 12.0 (18m), 30.4 (21m)
     - Jaylen Wells SF/SG depth SF1 · LIBRE · techo top5 37.4 · p90 33.8 · proy 21.6 · últimos: 10.8 (27m), 22.6 (23m), 19.7 (26m)
 - **Luke Kornet** SAS C (LIBRE): sano → **Out** · Personal · regreso est. 2026-12-13 (5 días, se pierde 1 juego, 1 de 2 esta semana). Kornet (personal) is out for Tuesday's game against Memphis, Jared Weiss of The Athletic reports.
+- **Luka Dončić** LAL PG (de White): sano → **Day-To-Day** · Calf · regreso est. 2026-12-10 (2 días, se pierde 0 juegos, 0 de 1 esta semana). Doncic (calf) did not practice Tuesday, Dan Woike of The Athletic reports.
+- **Austin Reaves** LAL PG/SG (de LatinBet24): sano → **Day-To-Day** · Heel · regreso est. 2026-12-10 (2 días, se pierde 0 juegos, 0 de 1 esta semana). Reaves (heel) did not practice Tuesday, according to Benjamin Royer of The Orange County Register.
 
 ## Libres de la liga que ganan minutos hoy
 - **Zach Edey** C · por la baja de Ty Jerome · techo top5 45.0 · p90 45.0 · proy 28.8 · últimos: 17.0 (22m), 18.9 (22m)
