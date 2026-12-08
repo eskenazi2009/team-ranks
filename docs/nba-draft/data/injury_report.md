@@ -1,5 +1,5 @@
 # Lesiones 2026-12-08 · Benchwarmers
-Cambios desde 2026-12-08T02:54:07Z (generado 2026-12-08T19:07:42Z)
+Cambios desde 2026-12-08T02:54:07Z (generado 2026-12-08T19:23:55Z)
 
 ## Nuevas o agravadas
 - **Ty Jerome** MEM PG/SG (de Magic Wonder Year): Day-To-Day → **Out** · Hamstring · regreso est. 2026-12-11 (3 días, se pierde 1 juego, 1 de 2 esta semana). Strain
