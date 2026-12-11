@@ -1,5 +1,5 @@
 # Lesiones 2026-12-10 · Benchwarmers
-Cambios desde 2026-12-10T10:42:41Z (generado 2026-12-11T02:58:50Z)
+Cambios desde 2026-12-10T10:42:41Z (generado 2026-12-11T02:59:49Z)
 
 ## Nuevas o agravadas
 - **Ty Jerome** MEM PG/SG (de Magic Wonder Year): Day-To-Day → **Out** · Hamstring · regreso est. 2027-01-03 (24 días, se pierde 10 juegos, 1 de 1 esta semana). Strain
@@ -57,7 +57,7 @@ Cambios desde 2026-12-10T10:42:41Z (generado 2026-12-11T02:58:50Z)
     - pierde minutos: James Harden PG depth PG1 · de White · últimos: 39.5 (32m), 28.5 (35m), 33.0 (26m)
 - RJ Barrett TOR (de Cooper Troopers): Out → sano
     - pierde minutos: Allen Graves C/PF/SF depth SF2 · LIBRE · últimos: 7.8 (20m), 9.1 (15m)
-    - pierde minutos: Scottie Barnes PF/SF/SG depth PF1 · de Levy heat 🔥 · últimos: 72.9 (39m), 41.8 (27m)
+    - pierde minutos: Scottie Barnes PF/SF/SG depth PF1 · de Levy heat 🔥 · últimos: 72.9 (39m), 42.8 (27m)
     - pierde minutos: Jamison Battle C/PF/SF depth PF2 · LIBRE · últimos: 25.0 (25m), 32.4 (20m)
     - pierde minutos: Immanuel Quickley PG/SG depth PG1 · de TIQUITI · últimos: 26.8 (32m), 41.2 (26m)
 - Josh Giddey CHI (de Shalommeyer): Day-To-Day → sano
