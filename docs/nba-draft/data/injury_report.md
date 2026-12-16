@@ -1,5 +1,5 @@
 # Lesiones 2026-12-16 · Benchwarmers
-Cambios desde 2026-12-15T16:12:06Z (generado 2026-12-16T08:55:10Z)
+Cambios desde 2026-12-15T16:12:06Z (generado 2026-12-16T09:57:17Z)
 
 ## Nuevas o agravadas
 - **Dylan Harper** SAS PG/SF/SG (de Boozer Beater): Day-To-Day → **Out** · Ankle · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Soreness
