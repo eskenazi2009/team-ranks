@@ -1,5 +1,5 @@
 # Lesiones 2026-12-16 · Benchwarmers
-Cambios desde 2026-12-16T09:57:17Z (generado 2026-12-16T19:45:53Z)
+Cambios desde 2026-12-16T09:57:17Z (generado 2026-12-16T21:38:43Z)
 
 ## Nuevas o agravadas
 - **Derrick White** BOS PG/SG (de TIQUITI): Day-To-Day → **Out** · Rest · regreso est. 2026-12-18 (2 días, se pierde 1 juego, 1 de 3 esta semana). White (rest) has been ruled out for Wednesday's game against Washington, Bobby Manning of CLNS Media Network reports.
@@ -27,7 +27,7 @@ Cambios desde 2026-12-16T09:57:17Z (generado 2026-12-16T19:45:53Z)
 - **Victor Wembanyama** SAS C (de LatinBet24): sano → **Day-To-Day** · Lower Body · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Wembanyama (right glute contusion) is questionable for Wednesday's game in Toronto, per Jared Weiss of The Athletic.
 - **Stephen Curry** GSW PG (de Magic Wonder Year): sano → **Day-To-Day** · Elbow · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Inflammation
 - **Bones Hyland** MIN PG/SG (de White): sano → **Day-To-Day** · Lower Leg · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Hyland (shin) is listed as questionable for Wednesday's game against the Lakers.
-- **Isaiah Joe** DET SF/SG (de Levy heat 🔥): sano → **Day-To-Day** · Illness · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Joe (illness) is probable for Wednesday's game against the Suns.
+- **Isaiah Joe** DET SF/SG (de Levy heat 🔥): sano → **Day-To-Day** · Illness · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Joe (illness) is questionable for Wednesday's game versus Phoenix.
 - **Jamison Battle** TOR C/PF/SF (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-16 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Soreness
 
 ## Libres de la liga que ganan minutos hoy
