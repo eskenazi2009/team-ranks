@@ -1,5 +1,5 @@
 # Lesiones 2026-12-17 · Benchwarmers
-Cambios desde 2026-12-17T02:43:28Z (generado 2026-12-17T16:12:55Z)
+Cambios desde 2026-12-17T02:43:28Z (generado 2026-12-17T18:17:48Z)
 
 ## Nuevas o agravadas
 - **Scottie Barnes** TOR PF/SF/SG (de Levy heat 🔥): sano → **Day-To-Day** · Knee · regreso est. 2026-12-18 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Barnes (knee) was cleared to return but did not re-enter Wednesday's 106-93 loss to San Antonio after suffering a right knee contusion.
@@ -9,6 +9,7 @@ Cambios desde 2026-12-17T02:43:28Z (generado 2026-12-17T16:12:55Z)
 - **Kris Dunn** DEN PG/SG (LIBRE): sano → **Day-To-Day** · Not Injury Related · regreso est. 2026-12-17 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Dunn was traded to the Nuggets on Wednesday in a multi-player swap, Shams Charania of ESPN reports.
 - **Derrick Jones Jr.** DEN PF/SF (LIBRE): sano → **Day-To-Day** · Not Injury Related · regreso est. 2026-12-17 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Jones was traded to the Nuggets on Wednesday as part of a multi-player deal, Shams Charania of ESPN reports.
 - **Steven Adams** HOU C (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-18 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Adams did not return to Wednesday's 122-111 win over the Bucks due to a back injury, per Varun Shankar of the Houston Chronicle. He finished with two points (1-1 FG), five rebounds, one assist and one block in nine minutes.
+- **Jabari Walker** PHI C/PF (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-17 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Walker (illness) has been downgraded to questionable for Thursday's game against Dallas.
 - **Noa Essengue** CHI PF/SF (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-18 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Essengue did not return to Wednesday's 131-96 win over Utah due to lower-back pain, K.C. Johnson of Chicago Sports Network reports. He finished with three points (1-3 FG, 0-1 3Pt, 1-3 FT) and one rebound in eight minutes.
 
 ## Mejoran o regresan
@@ -58,15 +59,10 @@ Cambios desde 2026-12-17T02:43:28Z (generado 2026-12-17T16:12:55Z)
     - pierde minutos: Jaden McDaniels PF/SF depth PF1 · de Shalommeyer · últimos: 33.5 (39m), 20.8 (30m), 47.1 (39m), 32.0 (39m)
     - pierde minutos: LaMelo Ball PG/SG depth PG1 · de Magic Wonder Year · últimos: 50.3 (30m), 59.5 (39m)
 - Isaiah Joe DET (de Levy heat 🔥): Out → Day-To-Day
+    - pierde minutos: Ausar Thompson PF/SF/SG depth SF1 · de Magic Wonder Year · últimos: 41.7 (29m), 27.6 (30m), 34.8 (32m), 36.7 (28m)
     - pierde minutos: Kevin Huerter SF/SG depth SG2 · LIBRE · últimos: 21.9 (31m), 17.2 (25m), 14.7 (19m), 20.1 (22m)
-    - pierde minutos: John Collins C/PF depth PF2 · de LatinBet24 · últimos: 32.3 (24m), 41.8 (33m), 10.2 (18m), 26.0 (30m)
-    - pierde minutos: Chaz Lanier PG/SG depth SG6 · LIBRE · últimos: 1.2 (4m), 5.0 (10m), 25.7 (23m)
     - pierde minutos: Daniss Jenkins PG/SG depth PG1 · de White · últimos: 35.2 (28m), 36.4 (33m), 28.9 (35m), 29.5 (31m)
-- Kasparas Jakučionis MIL (LIBRE): Out → Day-To-Day
-    - pierde minutos: Tyler Herro PG/SG depth SG1 · de Cooper Troopers · últimos: 41.5 (38m), 26.2 (32m), 15.9 (27m), 20.9 (28m)
-    - pierde minutos: AJ Green SF/SG depth SG2 · LIBRE · últimos: 8.7 (15m), 11.2 (15m), 13.9 (22m), 19.5 (16m)
-    - pierde minutos: Pete Nance C/PF/SF depth C2 · LIBRE · últimos: 17.1 (22m), 30.1 (29m), 11.2 (26m), 13.0 (30m)
-    - pierde minutos: Nate Ament PF/SF depth SF2 · LIBRE · últimos: 28.0 (25m), 7.8 (23m), 27.8 (32m)
+    - pierde minutos: Duncan Robinson SF/SG depth SG1 · LIBRE · últimos: 25.4 (30m), 27.6 (32m), 17.6 (32m), 28.6 (30m)
 - Luke Kornet SAS (LIBRE): Out → Day-To-Day
     - pierde minutos: Victor Wembanyama C depth C1 · de LatinBet24 · últimos: 53.3 (39m), 89.2 (39m), 61.9 (31m), 67.7 (27m)
     - pierde minutos: Stephon Castle PG/SF/SG depth SG1 · de Winning Time · últimos: 30.5 (36m), 36.2 (40m), 55.2 (36m), 37.4 (28m)
@@ -97,3 +93,8 @@ Cambios desde 2026-12-17T02:43:28Z (generado 2026-12-17T16:12:55Z)
     - pierde minutos: Landry Shamet SF/SG depth SF2 · LIBRE · últimos: 28.9 (35m), 8.9 (26m), 36.0 (34m), 30.1 (29m)
     - pierde minutos: Jalen Brunson PG depth PG1 · de Brunson Burner · últimos: 34.7 (37m), 39.6 (37m), 28.1 (36m), 43.2 (39m)
     - pierde minutos: Mikal Bridges PF/SF/SG depth SF1 · de Magic Wonder Year · últimos: 30.8 (33m), 41.4 (38m), 42.1 (41m), 11.7 (32m)
+- Kasparas Jakučionis MIL (LIBRE): Out → sano
+    - pierde minutos: Tyler Herro PG/SG depth SG1 · de Cooper Troopers · últimos: 41.5 (38m), 26.2 (32m), 15.9 (27m), 20.9 (28m)
+    - pierde minutos: AJ Green SF/SG depth SG2 · LIBRE · últimos: 8.7 (15m), 11.2 (15m), 13.9 (22m), 19.5 (16m)
+    - pierde minutos: Pete Nance C/PF/SF depth C2 · LIBRE · últimos: 17.1 (22m), 30.1 (29m), 11.2 (26m), 13.0 (30m)
+    - pierde minutos: Nate Ament PF/SF depth SF2 · LIBRE · últimos: 28.0 (25m), 7.8 (23m), 27.8 (32m)
