@@ -1,5 +1,5 @@
 # Lesiones 2026-12-18 · Benchwarmers
-Cambios desde 2026-12-17T22:43:53Z (generado 2026-12-18T16:02:03Z)
+Cambios desde 2026-12-17T22:43:53Z (generado 2026-12-18T18:01:55Z)
 
 ## Nuevas o agravadas
 - **Jaime Jaquez Jr.** MIL PF/SF/SG (LIBRE): Day-To-Day → **Out** · Ankle · regreso est. 2026-12-20 (2 días, se pierde 1 juego, 1 de 2 esta semana). Inflammation
@@ -14,17 +14,27 @@ Cambios desde 2026-12-17T22:43:53Z (generado 2026-12-18T16:02:03Z)
     - Dejounte Murray PG/SG depth PG1 · de TIQUITI · techo top5 43.3 · p90 44.0 · proy 37.7 · últimos: 20.2 (20m), 11.9 (18m), 14.3 (25m)
     - Dillon Brooks PF/SF/SG depth SF1 · de Winning Time · techo top5 48.9 · p90 42.0 · proy 25.6 · últimos: 36.3 (31m), 24.4 (31m), 36.1 (33m)
     - Jordan Goodwin SF/SG depth SF2 · LIBRE · techo top5 42.2 · p90 32.9 · proy 20.0 · últimos: 19.4 (22m), 16.1 (17m), 29.1 (30m)
+- **Draymond Green** GSW C/PF (LIBRE): Day-To-Day → **Out** · Abdomen · regreso est. 2026-12-20 (2 días, se pierde 1 juego, 1 de 2 esta semana). Green (abdomen) has been ruled out for Friday's game against the Raptors.
+    - Stephen Curry PG depth PG1 · de Magic Wonder Year · techo top5 67.3 · p90 59.1 · proy 42.9 · últimos: 32.8 (30m), 59.3 (33m)
+    - Brandin Podziemski PG/SG depth SG1 · de White · techo top5 48.8 · p90 42.0 · proy 30.2 · últimos: 45.2 (37m), 14.7 (30m), 41.8 (31m)
+    - Al Horford C/PF depth C3 · LIBRE · techo top5 40.5 · p90 35.0 · proy 15.5 · últimos: 13.8 (21m), 0.0 (5m), 8.5 (15m)
+    - Gui Santos PF/SF depth SF1 · LIBRE · techo top5 42.0 · p90 36.6 · proy 18.5 · últimos: 11.2 (25m), 12.9 (22m), 23.4 (25m)
+    - De'Anthony Melton PG/SG depth SG2 · de Winning Time · techo top5 40.5 · p90 38.3 · proy 25.8 · últimos: 21.9 (24m), 34.4 (25m)
 - **Mohamed Diawara** NYK PF (LIBRE): Day-To-Day → **Out** · Calf · regreso est. 2026-12-21 (3 días, se pierde 1 juego, 1 de 1 esta semana). Strain
 - **Luka Dončić** LAL PG (de White): sano → **Day-To-Day** · Calf · regreso est. 2026-12-18 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.
 - **Tyler Herro** MIL PG/SG (de Cooper Troopers): sano → **Day-To-Day** · Foot · regreso est. 2026-12-18 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Soreness
 - **Egor Dëmin** BKN PG/SG (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-18 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Demin (illness) has been downgraded to questionable for Friday's game against the Magic, Sharif Phillips-Keaton of USA Today reports.
-- **Jonathan Kuminga** MIN PF/SF (de Boozer Beater): sano → **Day-To-Day** · Ankle · regreso est. 2026-12-18 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Inflammation
+- **Alex Sarr** WAS C/PF (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-18 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Sarr (illness) has been downgraded to questionable for Friday's game against the Knicks.
+- **Jonathan Kuminga** MIN PF/SF (de Boozer Beater): sano → **Day-To-Day**. Kuminga (foot) is listed as questionable for Friday's game against the Lakers.
+- **Wendell Carter Jr.** ORL C/PF (de Levy heat 🔥): sano → **Day-To-Day** · Ankle · regreso est. 2026-12-18 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Sprain
 - **Aaron Wiggins** ATL PF/SF/SG (de LatinBet24): sano → **Day-To-Day** · Achilles · regreso est. 2026-12-19 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Tendinitis
 
 ## Libres de la liga que ganan minutos hoy
 - **Ousmane Dieng** PF/SF/SG · por la baja de Jaime Jaquez Jr. · techo top5 44.6 · p90 35.1 · proy 6.7 · últimos: 9.7 (17m), 16.4 (16m), 28.0 (27m)
 - **Jordan Goodwin** SF/SG · por la baja de Collin Gillespie · techo top5 42.2 · p90 32.9 · proy 20.0 · últimos: 19.4 (22m), 16.1 (17m), 29.1 (30m)
+- **Gui Santos** PF/SF · por la baja de Draymond Green · techo top5 42.0 · p90 36.6 · proy 18.5 · últimos: 11.2 (25m), 12.9 (22m), 23.4 (25m)
 - **AJ Green** SF/SG · por la baja de Jaime Jaquez Jr. · techo top5 40.6 · p90 31.6 · proy 16.1 · últimos: 11.2 (15m), 13.9 (22m), 19.5 (16m)
+- **Al Horford** C/PF · por la baja de Draymond Green · techo top5 40.5 · p90 35.0 · proy 15.5 · últimos: 13.8 (21m), 0.0 (5m), 8.5 (15m)
 
 ## Mejoran o regresan
 - Tyrese Haliburton IND (de Boozer Beater): Out → Day-To-Day
