@@ -1,5 +1,5 @@
 # Lesiones 2026-12-19 · Benchwarmers
-Cambios desde 2026-12-18T22:41:05Z (generado 2026-12-19T15:19:41Z)
+Cambios desde 2026-12-18T22:41:05Z (generado 2026-12-19T17:31:10Z)
 
 ## Nuevas o agravadas
 - **Kyrie Irving** DAL PG/SG (de Magic Wonder Year): Day-To-Day → **Out** · Knee · regreso est. 2026-12-22 (3 días, se pierde 1 juego, 1 de 1 esta semana). Not Specified
@@ -49,7 +49,7 @@ Cambios desde 2026-12-18T22:41:05Z (generado 2026-12-19T15:19:41Z)
     - pierde minutos: Jordan Goodwin SF/SG depth SF2 · LIBRE · últimos: 19.4 (22m), 16.1 (17m), 29.1 (30m), 12.1 (24m)
 - De'Anthony Melton GSW (de Winning Time): Out → Day-To-Day
     - pierde minutos: Brandin Podziemski PG/SG depth SG1 · de White · últimos: 45.2 (37m), 14.7 (30m), 41.8 (31m), 26.2 (37m)
-    - pierde minutos: Gary Payton II PG/SF/SG depth SG3 · LIBRE · últimos: 9.8 (10m), 9.7 (14m), 9.3 (17m), 34.1 (24m)
+    - pierde minutos: Gary Payton II PG/SF/SG depth SG3 · LIBRE · últimos: 9.8 (10m), 9.7 (14m), 9.3 (17m), 32.1 (24m)
     - pierde minutos: Stephen Curry PG depth PG1 · de Magic Wonder Year · últimos: 32.8 (30m), 59.3 (33m), 38.9 (34m)
     - pierde minutos: Yaxel Lendeborg C/PF/SF depth PF1 · de Cooper Troopers · últimos: 56.9 (36m), 28.1 (33m), 23.0 (29m), 17.4 (29m)
 - Draymond Green GSW (LIBRE): Out → Day-To-Day
