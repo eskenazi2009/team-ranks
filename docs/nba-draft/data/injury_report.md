@@ -1,37 +1,56 @@
 # Lesiones 2026-12-19 · Benchwarmers
-Cambios desde 2026-12-18T22:41:05Z (generado 2026-12-19T17:31:10Z)
+Cambios desde 2026-12-18T22:41:05Z (generado 2026-12-19T21:58:43Z)
 
 ## Nuevas o agravadas
+- **Luka Dončić** LAL PG (de White): Day-To-Day → **Out** · Calf · regreso est. 2026-12-21 (2 días, se pierde 1 juego, 1 de 1 esta semana). Bruise
+    - Austin Reaves PG/SG depth SG1 · de LatinBet24 · techo top5 65.1 · p90 54.3 · proy 41.8 · últimos: 48.6 (36m), 58.0 (39m), 64.2 (38m)
+    - Collin Sexton PG/SG depth PG2 · LIBRE · techo top5 41.9 · p90 37.1 · proy 18.6 · últimos: 16.2 (18m), 7.7 (11m), 19.6 (17m)
+    - Quentin Grimes SF/SG depth SG2 · LIBRE · techo top5 49.1 · p90 39.7 · proy 22.5 · últimos: 40.1 (40m), 25.3 (32m), 17.9 (31m)
+    - Sandro Mamukelashvili C/PF depth C2 · LIBRE · techo top5 44.3 · p90 37.7 · proy 27.0 · últimos: 15.1 (22m), 8.5 (17m), 5.9 (9m)
+    - Jake LaRavia SF/SG depth PF1 · LIBRE · techo top5 44.1 · p90 30.9 · proy 19.8 · últimos: 32.1 (29m), 17.8 (28m), 21.9 (34m)
 - **Kyrie Irving** DAL PG/SG (de Magic Wonder Year): Day-To-Day → **Out** · Knee · regreso est. 2026-12-22 (3 días, se pierde 1 juego, 1 de 1 esta semana). Not Specified
     - Cooper Flagg PG/SF/SG depth SF1 · de Cooper Troopers · techo top5 69.2 · p90 58.9 · proy 43.8 · últimos: 65.9 (38m), 72.9 (41m), 58.1 (39m)
     - Naji Marshall PF/SF/SG depth SF2 · LIBRE · techo top5 51.9 · p90 42.2 · proy 23.7 · últimos: 7.6 (19m), 32.5 (29m), 22.3 (25m)
     - Santi Aldama PF/SF depth PF2 · LIBRE · techo top5 50.4 · p90 41.6 · proy 24.1 · últimos: 12.7 (15m), 14.2 (15m), 42.3 (39m)
     - Walter Clayton Jr. PG depth PG2 · LIBRE · techo top5 33.8 · p90 28.9 · proy 15.1 · últimos: 22.9 (21m), 9.0 (9m), 19.2 (15m)
     - Daniel Gafford C depth C1 · de Boozer Beater · techo top5 41.8 · p90 37.0 · proy 22.1 · últimos: 40.7 (29m), 24.9 (30m), 26.6 (27m)
+- **Ajay Mitchell** OKC PG/SF/SG (LIBRE): sano → **Out** · Knee · fuera toda la temporada (regreso est. 2027-10-01). The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania of ESPN reports.
+    - Shai Gilgeous-Alexander PG/SG depth PG1 · de Brunson Burner · techo top5 71.3 · p90 63.7 · proy 47.6 · últimos: 41.2 (36m), 43.5 (30m), 36.4 (35m)
+    - Isaiah Hartenstein C/PF depth C1 · LIBRE · techo top5 50.9 · p90 41.4 · proy 29.3 · últimos: 25.0 (30m)
+    - Jaylin Williams C/PF depth C3 · LIBRE · techo top5 51.9 · p90 38.2 · proy 17.5 · últimos: sin juegos
+    - Nique Clifford SF/SG depth SG2 · LIBRE · techo top5 43.0 · p90 37.1 · proy 6.9 · últimos: 0.0 (3m), 23.9 (23m), 2.4 (8m)
+    - Jared McCain PG/SG depth SG1 · de Magic Wonder Year · techo top5 34.6 · p90 29.8 · proy 25.3 · últimos: 28.9 (30m), 20.7 (29m), 35.7 (31m)
 - **Anthony Davis** WAS C/PF (de LatinBet24): sano → **Day-To-Day** · Back · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Davis (back) has been ruled out for Friday's game against the Knicks.
-- **Brandon Miller** CHA PF/SF/SG (de Brunson Burner): sano → **Day-To-Day** · Head · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Miller exited Friday's 121-109 win over the Thunder at halftime due to concussion-like symptoms, ending the game with seven points (2-9 FG, 1-6 3Pt, 2-2 FT), five rebounds and four assists across 16 minutes.
 - **Jalen Duren** DET C (de Cooper Troopers): sano → **Day-To-Day** · Hamstring · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Duren (hamstring) won't play in Friday's game against Cleveland, Hunter Patterson of The Athletic reports.
 - **Brandon Ingram** LAC PF/SF/SG (de TIQUITI): sano → **Day-To-Day** · Head · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Bruise
-- **Ajay Mitchell** OKC PG/SF/SG (de LatinBet24): sano → **Day-To-Day** · Knee · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Mitchell exited Friday's 121-109 loss to the Hornets in the second quarter and did not return due to an apparent left knee injury, finishing with 12 points (5-7 FG, 1-3 3Pt, 1-2 FT), four assists, two rebounds and one steal across 15 minute
+- **Josh Giddey** CHI PG/SG (de Shalommeyer): sano → **Day-To-Day** · Shoulder · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Soreness
+- **Norman Powell** CHI SF/SG (de Cooper Troopers): sano → **Day-To-Day** · Illness · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Powell (illness) is listed as questionable ahead of Saturday's game against the Mavericks.
 - **Dillon Brooks** PHX PF/SF/SG (de Winning Time): sano → **Day-To-Day** · Knee · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Brooks (knee) has been ruled out for the remainder of Friday's game against Milwaukee, Duane Rankin of The Arizona Republic reports.
+- **Tre Jones** CHI PG/SF/SG (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Jones is questionable for Saturday's game against Dallas due to an illness.
 - **Jakob Poeltl** TOR C (de Levy heat 🔥): sano → **Day-To-Day** · Oblique · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Strain
 - **Neemias Queta** BOS C (LIBRE): sano → **Day-To-Day** · Knee · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Bruise
+- **Jalen Smith** CHI C/PF (LIBRE): sano → **Day-To-Day** · Calf · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Soreness
+- **Jamal Shead** TOR PG/SG (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Shead is questionable to play Saturday against the Rockets due to an illness.
 - **Isaiah Jackson** LAC C (LIBRE): sano → **Day-To-Day** · Head · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Bruise
 - **Jaylin Williams** OKC C/PF (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-20 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Williams exited Friday's 121-109 loss to the Hornets in the third quarter due to an apparent back injury and didn't return, finishing with three points (1-5 FG, 1-4 3Pt), five rebounds and an assist across 16 minutes.
 - **Matisse Thybulle** LAL SF/SG (LIBRE): sano → **Day-To-Day** · Knee · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Bruise
+- **Patrick Williams** CHI PF (LIBRE): sano → **Day-To-Day** · Hamstring · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Strain
 - **Landry Shamet** NYK SF/SG (LIBRE): sano → **Day-To-Day** · Calf · regreso est. 2026-12-21 (2 días, se pierde 0 juegos, 0 de 0 esta semana). Shamet won't play Friday against the Wizards due to a right calf injury.
+- **Adou Thiero** LAL PF/SF (LIBRE): sano → **Day-To-Day** · Face · regreso est. 2026-12-19 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Thiero is questionable to play Saturday in Denver due to a left orbital contusion, Dave McMenamin of ESPN.com reports.
 
 ## Libres de la liga que ganan minutos hoy
 - **Naji Marshall** PF/SF/SG · por la baja de Kyrie Irving · techo top5 51.9 · p90 42.2 · proy 23.7 · últimos: 7.6 (19m), 32.5 (29m), 22.3 (25m)
+- **Jaylin Williams** C/PF · por la baja de Ajay Mitchell · techo top5 51.9 · p90 38.2 · proy 17.5 · últimos: sin juegos
+- **Isaiah Hartenstein** C/PF · por la baja de Ajay Mitchell · techo top5 50.9 · p90 41.4 · proy 29.3 · últimos: 25.0 (30m)
 - **Santi Aldama** PF/SF · por la baja de Kyrie Irving · techo top5 50.4 · p90 41.6 · proy 24.1 · últimos: 12.7 (15m), 14.2 (15m), 42.3 (39m)
+- **Quentin Grimes** SF/SG · por la baja de Luka Dončić · techo top5 49.1 · p90 39.7 · proy 22.5 · últimos: 40.1 (40m), 25.3 (32m), 17.9 (31m)
+- **Sandro Mamukelashvili** C/PF · por la baja de Luka Dončić · techo top5 44.3 · p90 37.7 · proy 27.0 · últimos: 15.1 (22m), 8.5 (17m), 5.9 (9m)
+- **Jake LaRavia** SF/SG · por la baja de Luka Dončić · techo top5 44.1 · p90 30.9 · proy 19.8 · últimos: 32.1 (29m), 17.8 (28m), 21.9 (34m)
+- **Nique Clifford** SF/SG · por la baja de Ajay Mitchell · techo top5 43.0 · p90 37.1 · proy 6.9 · últimos: 0.0 (3m), 23.9 (23m), 2.4 (8m)
+- **Collin Sexton** PG/SG · por la baja de Luka Dončić · techo top5 41.9 · p90 37.1 · proy 18.6 · últimos: 16.2 (18m), 7.7 (11m), 19.6 (17m)
 - **Walter Clayton Jr.** PG · por la baja de Kyrie Irving · techo top5 33.8 · p90 28.9 · proy 15.1 · últimos: 22.9 (21m), 9.0 (9m), 19.2 (15m)
 
 ## Mejoran o regresan
-- Scottie Barnes TOR (de Levy heat 🔥): Out → Day-To-Day
-    - pierde minutos: Jamison Battle C/PF/SF depth PF2 · LIBRE · últimos: 14.3 (17m), 38.2 (30m)
-    - pierde minutos: Collin Murray-Boyles C/PF depth C2 · LIBRE · últimos: 48.4 (28m)
-    - pierde minutos: RJ Barrett PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 26.9 (29m), 22.8 (33m), 37.6 (39m)
-    - pierde minutos: Ja'Kobe Walter SF/SG depth SG1 · LIBRE · últimos: 31.7 (36m), 12.6 (30m), 25.4 (32m), 35.1 (34m)
 - Aaron Gordon LAC (de Shalommeyer): Out → Day-To-Day
     - pierde minutos: Baba Miller PF/SF depth C4 · LIBRE · últimos: 14.9 (16m), 18.5 (31m)
     - pierde minutos: Keaton Wagler PG/SG depth PG2 · LIBRE · últimos: 15.9 (17m), 23.6 (26m), 30.3 (24m)
@@ -78,22 +97,30 @@ Cambios desde 2026-12-18T22:41:05Z (generado 2026-12-19T17:31:10Z)
     - pierde minutos: Pete Nance C/PF/SF depth C2 · LIBRE · últimos: 30.1 (29m), 11.2 (26m), 13.0 (30m), 7.9 (16m)
     - pierde minutos: Kel'el Ware C/PF depth C1 · de Cooper Troopers · últimos: 28.8 (27m), 27.1 (32m), 25.3 (28m), 38.1 (36m)
 - Jamison Battle TOR (LIBRE): Out → Day-To-Day
-    - pierde minutos: Scottie Barnes PF/SF/SG depth PF1 · de Levy heat 🔥 · últimos: 53.8 (35m), 48.2 (36m), 24.3 (27m)
     - pierde minutos: Collin Murray-Boyles C/PF depth C2 · LIBRE · últimos: 48.4 (28m)
     - pierde minutos: RJ Barrett PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 26.9 (29m), 22.8 (33m), 37.6 (39m)
     - pierde minutos: Ja'Kobe Walter SF/SG depth SG1 · LIBRE · últimos: 31.7 (36m), 12.6 (30m), 25.4 (32m), 35.1 (34m)
-- Luka Dončić LAL (de White): Day-To-Day → sano
+    - pierde minutos: Immanuel Quickley PG/SG depth PG1 · de TIQUITI · últimos: 36.5 (33m), 24.0 (32m), 24.0 (28m), 41.2 (38m)
 - Stephen Curry GSW (de Magic Wonder Year): Day-To-Day → sano
 - Coby White CHA (de Winning Time): Out → sano
     - pierde minutos: Christian Anderson PG/SG depth PG2 · LIBRE · últimos: 18.3 (21m), 27.6 (16m), 20.9 (19m), 27.6 (25m)
     - pierde minutos: Naz Reid C/PF depth PF1 · de Cooper Troopers · últimos: 27.3 (32m), 17.3 (33m), 18.7 (32m), 33.6 (36m)
     - pierde minutos: Grant Williams PF depth SF2 · LIBRE · últimos: 10.8 (19m), 15.0 (22m), 14.9 (20m), 23.3 (29m)
     - pierde minutos: Grayson Allen SF/SG depth SG1 · LIBRE · últimos: 20.5 (27m), 23.0 (29m), 21.1 (28m), 39.2 (36m)
+- Rui Hachimura DEN (de Winning Time): Day-To-Day → sano
+- Egor Dëmin BKN (LIBRE): Day-To-Day → sano
 - Alex Sarr WAS (LIBRE): Day-To-Day → sano
+- Jrue Holiday POR (de Boozer Beater): Out → sano
+    - pierde minutos: Toumani Camara PF/SF/SG depth SF1 · de TIQUITI · últimos: 36.8 (37m), 21.8 (35m), 29.2 (37m)
+    - pierde minutos: Ja Morant PG/SG depth PG2 · de Boozer Beater · últimos: 29.7 (39m), 36.4 (34m), 48.5 (36m)
+    - pierde minutos: Deni Avdija PF/SF/SG depth PF1 · de Levy heat 🔥 · últimos: 62.1 (35m), 39.6 (37m), 44.5 (36m)
+    - pierde minutos: Sidy Cissoko C/PF/SG depth PF2 · LIBRE · últimos: 19.9 (29m), 19.0 (24m), 14.8 (27m)
 - Payton Pritchard BOS (de Brunson Burner): Out → sano
     - pierde minutos: Derrick White PG/SG depth PG1 · de TIQUITI · últimos: 31.0 (36m), 44.3 (31m), 34.7 (27m)
     - pierde minutos: Mike Conley PG depth PG3 · LIBRE · últimos: 15.7 (15m), 10.7 (10m), 29.8 (28m)
     - pierde minutos: Baylor Scheierman PF/SF/SG depth SF2 · LIBRE · últimos: 25.5 (30m), 58.3 (26m), 26.4 (30m)
     - pierde minutos: Jayson Tatum PF/SF depth SF1 · de Cooper Troopers · últimos: 62.7 (38m), 55.4 (40m), 69.7 (30m)
 - Collin Murray-Boyles TOR (LIBRE): GTD → sano
+- Kris Dunn DEN (LIBRE): Day-To-Day → sano
+- Derrick Jones Jr. DEN (LIBRE): Day-To-Day → sano
 - Isaiah Joe DET (de Levy heat 🔥): Day-To-Day → sano
