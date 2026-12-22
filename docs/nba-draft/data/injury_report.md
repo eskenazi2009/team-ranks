@@ -1,40 +1,78 @@
 # Lesiones 2026-12-22 · Benchwarmers
-Cambios desde 2026-12-22T03:28:15Z (generado 2026-12-22T19:52:25Z)
+Cambios desde 2026-12-22T03:28:15Z (generado 2026-12-22T23:45:43Z)
 
 ## Nuevas o agravadas
+- **Stephen Curry** GSW PG (de Magic Wonder Year): sano → **Out** · Elbow · regreso est. 2026-12-23 (1 días, se pierde 1 juego, 1 de 4 esta semana). Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.
+    - Brandin Podziemski PG/SG depth SG1 · de White · techo top5 48.8 · p90 42.0 · proy 30.2 · últimos: 41.8 (31m), 26.2 (37m), 27.5 (34m)
+    - Brandon Williams PG depth PG2 · LIBRE · techo top5 37.0 · p90 33.7 · proy 15.6 · últimos: 18.1 (17m), 16.0 (18m), 17.6 (19m)
+    - Gui Santos PF/SF depth SF1 · LIBRE · techo top5 42.0 · p90 36.6 · proy 18.5 · últimos: 23.4 (25m), 18.8 (27m), 12.5 (24m)
+    - Yaxel Lendeborg C/PF/SF depth PF1 · de Cooper Troopers · techo top5 None · p90 None · proy 38.3 · últimos: 23.0 (29m), 17.4 (29m), 44.2 (34m)
+    - Charles Bassey C depth C2 · LIBRE · techo top5 None · p90 None · proy 21.3 · últimos: 14.2 (19m), 23.8 (24m), 36.1 (29m)
+- **LeBron James** PHI PF/PG/SF (de Magic Wonder Year): sano → **Out** · Back · regreso est. 2026-12-25 (3 días, se pierde 1 juego, 1 de 3 esta semana). James (back) won't play in Wednesday's game against the Rockets.
+    - Tyrese Maxey PG/SG depth PG1 · de Shalommeyer · techo top5 71.2 · p90 63.4 · proy 44.5 · últimos: 44.4 (33m), 28.7 (36m)
+    - Jaylen Brown PF/SF/SG depth SF1 · de Cooper Troopers · techo top5 66.3 · p90 59.5 · proy 40.1 · últimos: 11.6 (25m), 35.6 (32m)
+    - VJ Edgecombe PG/SF/SG depth SG1 · de TIQUITI · techo top5 56.3 · p90 45.3 · proy 30.6 · últimos: 39.0 (40m), 24.9 (37m)
+    - Dominick Barlow C/PF depth PF2 · LIBRE · techo top5 37.2 · p90 28.6 · proy 16.3 · últimos: 10.8 (18m), 6.4 (14m)
+    - Anfernee Simons PG/SG depth PG2 · LIBRE · techo top5 43.0 · p90 37.0 · proy 23.3 · últimos: 2.2 (12m), 8.0 (14m)
 - **Jabari Smith Jr.** HOU C/PF (de White): Day-To-Day → **Out** · Ankle · regreso est. 2026-12-27 (5 días, se pierde 1 juego, 1 de 2 esta semana). Sprain
     - Alperen Şengün C/PF depth C1 · de Winning Time · techo top5 76.0 · p90 66.9 · proy 44.2 · últimos: 35.7 (26m), 44.5 (34m), 56.5 (36m)
     - Kevin Durant PF/SF depth SF1 · de Boozer Beater · techo top5 59.2 · p90 54.9 · proy 40.0 · últimos: 26.7 (30m), 23.7 (29m), 27.2 (35m)
     - Reed Sheppard PG/SG depth SG2 · LIBRE · techo top5 57.7 · p90 41.6 · proy 24.1 · últimos: 30.6 (21m), 22.7 (21m), 16.9 (20m)
     - Amen Thompson PG/SF/SG depth SG1 · de Levy heat 🔥 · techo top5 56.2 · p90 51.2 · proy 32.3 · últimos: 24.3 (21m), 29.0 (32m), 13.1 (31m)
     - Fred VanVleet PG depth PG1 · de Magic Wonder Year · techo top5 53.6 · p90 48.4 · proy 28.4 · últimos: 31.1 (24m), 34.1 (27m), 38.1 (34m)
-- **Stephen Curry** GSW PG (de Magic Wonder Year): sano → **Day-To-Day** · Elbow · regreso est. 2026-12-22 (0 días, se pierde 0 juegos, 0 de 4 esta semana). Curry (elbow) is questionable to face the Mavs on Tuesday.
+- **Moussa Diabaté** CHA C/PF (de TIQUITI): sano → **Out** · Concussion · regreso est. 2026-12-26 (4 días, se pierde 1 juego, 1 de 3 esta semana). Diabate (concussion) is out for Wednesday's game against the Magic.
+    - Brandon Miller PF/SF/SG depth SF1 · de Brunson Burner · techo top5 53.7 · p90 50.8 · proy 39.0 · últimos: 52.6 (32m), 20.0 (17m), 29.4 (38m), 23.5 (31m)
+    - Grayson Allen SF/SG depth SG1 · LIBRE · techo top5 50.2 · p90 43.5 · proy 26.4 · últimos: 21.1 (28m), 39.2 (36m), 27.8 (39m), 41.2 (36m)
+    - Naz Reid C/PF depth PF1 · de Cooper Troopers · techo top5 48.6 · p90 44.3 · proy 34.7 · últimos: 18.7 (32m), 33.6 (36m), 49.1 (43m), 44.7 (37m)
+    - Dennis Schröder PG/SG depth SG2 · LIBRE · techo top5 45.9 · p90 38.1 · proy 16.7 · últimos: 10.4 (18m), 18.2 (23m), 11.0 (16m), 16.7 (18m)
+    - Ryan Kalkbrenner C depth C2 · LIBRE · techo top5 33.8 · p90 26.8 · proy 15.8 · últimos: 21.0 (21m), 33.1 (26m), 21.2 (17m), 22.4 (26m)
+- **Jakob Poeltl** TOR C (de Levy heat 🔥): Day-To-Day → **Out** · Oblique · regreso est. 2026-12-23 (1 días, se pierde 1 juego, 1 de 3 esta semana). Strain
+    - Immanuel Quickley PG/SG depth PG1 · de TIQUITI · techo top5 53.7 · p90 46.3 · proy 33.4 · últimos: 24.0 (28m), 41.2 (38m), 34.7 (29m)
+    - Collin Murray-Boyles C/PF depth C2 · de Magic Wonder Year · techo top5 40.6 · p90 33.1 · proy 24.8 · últimos: 48.4 (28m), 52.6 (31m)
+    - RJ Barrett PF/SF/SG depth SF1 · de Cooper Troopers · techo top5 44.7 · p90 42.6 · proy 35.2 · últimos: 22.8 (33m), 37.6 (39m), 33.8 (36m)
+    - Jamal Shead PG/SG depth SG1 · LIBRE · techo top5 37.9 · p90 30.2 · proy 20.7 · últimos: 19.6 (20m), 18.2 (31m), 20.5 (27m)
+    - Ja'Kobe Walter SF/SG depth PG2 · de Cooper Troopers · techo top5 33.0 · p90 28.2 · proy 23.4 · últimos: 25.4 (32m), 35.1 (34m), 30.6 (32m)
+- **Draymond Green** GSW C/PF (LIBRE): Day-To-Day → **Out** · Abdomen · regreso est. 2026-12-23 (1 días, se pierde 1 juego, 1 de 4 esta semana). Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.
+    - Brandin Podziemski PG/SG depth SG1 · de White · techo top5 48.8 · p90 42.0 · proy 30.2 · últimos: 41.8 (31m), 26.2 (37m), 27.5 (34m)
+    - Gui Santos PF/SF depth SF1 · LIBRE · techo top5 42.0 · p90 36.6 · proy 18.5 · últimos: 23.4 (25m), 18.8 (27m), 12.5 (24m)
+    - Yaxel Lendeborg C/PF/SF depth PF1 · de Cooper Troopers · techo top5 None · p90 None · proy 38.3 · últimos: 23.0 (29m), 17.4 (29m), 44.2 (34m)
+    - Brandon Williams PG depth PG2 · LIBRE · techo top5 37.0 · p90 33.7 · proy 15.6 · últimos: 18.1 (17m), 16.0 (18m), 17.6 (19m)
+    - Charles Bassey C depth C2 · LIBRE · techo top5 None · p90 None · proy 21.3 · últimos: 14.2 (19m), 23.8 (24m), 36.1 (29m)
+- **Jaylin Williams** OKC C/PF (LIBRE): Day-To-Day → **Out** · Back · regreso est. 2026-12-23 (1 días, se pierde 1 juego, 1 de 4 esta semana). Spasms
+- **Al Horford** GSW C/PF (LIBRE): Day-To-Day → **Out** · Back · regreso est. 2026-12-23 (1 días, se pierde 1 juego, 1 de 4 esta semana). Horford (back) is out for Tuesday's game against the Mavericks.
+- **Cedric Coward** MEM SF/SG (de LatinBet24): sano → **Day-To-Day** · Neck · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 3 esta semana). Coward (neck) is questionable for Wednesday's game against the Raptors.
 - **John Collins** DET C/PF (de LatinBet24): sano → **Day-To-Day** · Hamstring · regreso est. 2026-12-22 (0 días, se pierde 0 juegos, 0 de 4 esta semana). Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder.
+- **Tari Eason** HOU SF/SG (LIBRE): sano → **Day-To-Day** · Toe · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.
+- **Charles Bassey** GSW C (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2026-12-22 (0 días, se pierde 0 juegos, 0 de 4 esta semana). Bassey (illness) is expected to play Tuesday against Dallas.
+- **Marcus Smart** HOU PG/SF/SG (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Smart (back) is questionable for Wednesday's game against the 76ers.
+- **Jaylon Tyson** CLE PF/SF/SG (LIBRE): sano → **Day-To-Day** · Ankle · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Tyson (ankle management) is questionable for Wednesday's game against the Wizards.
+- **Terrence Shannon Jr.** MIN PF/SF/SG (LIBRE): sano → **Day-To-Day** · Wrist · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 3 esta semana). Bruise
+- **Nate Ament** MIL PF/SF (LIBRE): sano → **Day-To-Day** · Back · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.
+- **Noa Essengue** CHI PF/SF (LIBRE): sano → **Day-To-Day** · Hip · regreso est. 2026-12-23 (1 días, se pierde 0 juegos, 0 de 2 esta semana). Essengue (hip) is questionable for Wednesday's game against Miami.
 
 ## Libres de la liga que ganan minutos hoy
 - **Reed Sheppard** PG/SG · por la baja de Jabari Smith Jr. · techo top5 57.7 · p90 41.6 · proy 24.1 · últimos: 30.6 (21m), 22.7 (21m), 16.9 (20m)
+- **Grayson Allen** SF/SG · por la baja de Moussa Diabaté · techo top5 50.2 · p90 43.5 · proy 26.4 · últimos: 21.1 (28m), 39.2 (36m), 27.8 (39m), 41.2 (36m)
+- **Dennis Schröder** PG/SG · por la baja de Moussa Diabaté · techo top5 45.9 · p90 38.1 · proy 16.7 · últimos: 10.4 (18m), 18.2 (23m), 11.0 (16m), 16.7 (18m)
+- **Anfernee Simons** PG/SG · por la baja de LeBron James · techo top5 43.0 · p90 37.0 · proy 23.3 · últimos: 2.2 (12m), 8.0 (14m)
+- **Gui Santos** PF/SF · por la baja de Stephen Curry · techo top5 42.0 · p90 36.6 · proy 18.5 · últimos: 23.4 (25m), 18.8 (27m), 12.5 (24m)
+- **Jamal Shead** PG/SG · por la baja de Jakob Poeltl · techo top5 37.9 · p90 30.2 · proy 20.7 · últimos: 19.6 (20m), 18.2 (31m), 20.5 (27m)
+- **Dominick Barlow** C/PF · por la baja de LeBron James · techo top5 37.2 · p90 28.6 · proy 16.3 · últimos: 10.8 (18m), 6.4 (14m)
+- **Brandon Williams** PG · por la baja de Stephen Curry · techo top5 37.0 · p90 33.7 · proy 15.6 · últimos: 18.1 (17m), 16.0 (18m), 17.6 (19m)
+- **Ryan Kalkbrenner** C · por la baja de Moussa Diabaté · techo top5 33.8 · p90 26.8 · proy 15.8 · últimos: 21.0 (21m), 33.1 (26m), 21.2 (17m), 22.4 (26m)
+- **Charles Bassey** C · por la baja de Stephen Curry · techo top5 None · p90 None · proy 21.3 · últimos: 14.2 (19m), 23.8 (24m), 36.1 (29m)
 
 ## Mejoran o regresan
-- Victor Wembanyama SAS (de LatinBet24): Out → Day-To-Day
-    - pierde minutos: Luke Kornet C depth C2 · LIBRE · últimos: 10.8 (12m), 3.6 (13m), 16.5 (22m)
-    - pierde minutos: Carter Bryant PF/SF depth SF2 · LIBRE · últimos: 16.4 (28m), 8.0 (20m), 24.4 (30m), 43.1 (27m)
-    - pierde minutos: Julian Champagnie PF/SF/SG depth SF1 · de Brunson Burner · últimos: 23.4 (31m), 26.0 (31m), 41.3 (33m), 23.4 (35m)
-    - pierde minutos: Dylan Harper PG/SF/SG depth PG1 · de Boozer Beater · últimos: 32.3 (32m), 38.6 (32m), 28.9 (34m), 47.5 (32m)
 - Jalen Brunson NYK (de Brunson Burner): Out → Day-To-Day
-    - pierde minutos: Landry Shamet SF/SG depth SF2 · LIBRE · últimos: 30.1 (29m)
     - pierde minutos: Jose Alvarado PG/SG depth PG2 · LIBRE · últimos: 0.0 (1m), 12.7 (17m), 25.1 (29m)
     - pierde minutos: Tyler Kolek PG/SG depth PG3 · LIBRE · últimos: 5.5 (9m), 18.4 (17m), 19.2 (20m)
     - pierde minutos: Karl-Anthony Towns C/PF depth C1 · de Winning Time · últimos: 38.2 (36m), 48.0 (33m), 55.8 (36m)
+    - pierde minutos: Mikal Bridges PF/SF/SG depth SF1 · de Magic Wonder Year · últimos: 11.7 (32m), 37.0 (35m), 37.7 (36m)
 - Darius Garland LAC (de Shalommeyer): Out → Day-To-Day
     - pierde minutos: Keaton Wagler PG/SG depth PG2 · LIBRE · últimos: 23.6 (26m), 30.3 (24m), 20.6 (28m), 15.0 (31m)
     - pierde minutos: Jalen Pickett PG/SG depth PG3 · LIBRE · últimos: 14.7 (12m), 11.5 (23m)
     - pierde minutos: Kobe Sanders PF/SF/SG depth SF2 · LIBRE · últimos: 17.6 (24m), 11.4 (26m), 13.0 (29m), 9.2 (19m)
     - pierde minutos: Baba Miller PF/SF depth C4 · LIBRE · últimos: 14.9 (16m), 18.5 (31m), 30.3 (26m), 16.0 (23m)
-- Trey Murphy III BKN (de Brunson Burner): Out → Day-To-Day
-    - pierde minutos: Egor Dëmin PG/SG depth SG2 · de White · últimos: 22.0 (21m), 40.2 (25m), 28.4 (30m)
-    - pierde minutos: Tyler Bilodeau PF/SF depth PF8 · LIBRE · últimos: 42.2 (32m)
-    - pierde minutos: Joshua Jefferson PF/SF depth PF7 · LIBRE · últimos: 21.3 (26m)
-    - pierde minutos: Julius Randle C/PF depth PF1 · de White · últimos: 41.5 (35m), 39.3 (37m), 35.6 (38m), 16.5 (22m)
 - Ja Morant POR (de Boozer Beater): Out → Day-To-Day
     - pierde minutos: Jrue Holiday PG/SF/SG depth PG2 · de Boozer Beater · últimos: 28.8 (34m), 40.6 (28m)
     - pierde minutos: Deni Avdija PF/SF/SG depth PF1 · de Levy heat 🔥 · últimos: 39.6 (37m), 44.5 (36m), 43.9 (40m), 29.2 (32m)
@@ -43,16 +81,6 @@ Cambios desde 2026-12-22T03:28:15Z (generado 2026-12-22T19:52:25Z)
 - Day'Ron Sharpe BKN (de Boozer Beater): Out → Day-To-Day
     - pierde minutos: Tyler Bilodeau PF/SF depth PF8 · LIBRE · últimos: 42.2 (32m)
     - pierde minutos: Grant Nelson SF/SG depth C2 · LIBRE · últimos: 18.2 (14m), 15.1 (15m), 8.7 (9m), 15.9 (24m)
-    - pierde minutos: Joshua Jefferson PF/SF depth PF7 · LIBRE · últimos: 21.3 (26m)
-    - pierde minutos: Trey Murphy III SF/SG depth SG1 · de Brunson Burner · últimos: 31.5 (33m), 30.0 (35m), 33.0 (33m)
-- Devin Vassell SAS (de Shalommeyer): Out → Day-To-Day
-    - pierde minutos: Tobias Harris PF depth PF2 · LIBRE · últimos: 25.2 (22m), 28.9 (23m), 27.6 (26m)
-    - pierde minutos: Carter Bryant PF/SF depth SF2 · LIBRE · últimos: 16.4 (28m), 8.0 (20m), 24.4 (30m), 43.1 (27m)
-    - pierde minutos: Julian Champagnie PF/SF/SG depth SF1 · de Brunson Burner · últimos: 23.4 (31m), 26.0 (31m), 41.3 (33m), 23.4 (35m)
-    - pierde minutos: Dylan Harper PG/SF/SG depth PG1 · de Boozer Beater · últimos: 32.3 (32m), 38.6 (32m), 28.9 (34m), 47.5 (32m)
-- Mikel Brown Jr. BKN (de Boozer Beater): Out → Day-To-Day
-    - pierde minutos: Tyler Bilodeau PF/SF depth PF8 · LIBRE · últimos: 42.2 (32m)
-    - pierde minutos: Jordan Poole PG/SG depth PG2 · LIBRE · últimos: 10.4 (16m), 12.4 (20m), 4.7 (16m), 22.6 (18m)
     - pierde minutos: Joshua Jefferson PF/SF depth PF7 · LIBRE · últimos: 21.3 (26m)
     - pierde minutos: Trey Murphy III SF/SG depth SG1 · de Brunson Burner · últimos: 31.5 (33m), 30.0 (35m), 33.0 (33m)
 - Dillon Brooks PHX (de Winning Time): Out → Day-To-Day
@@ -80,11 +108,6 @@ Cambios desde 2026-12-22T03:28:15Z (generado 2026-12-22T19:52:25Z)
     - pierde minutos: Brook Lopez C depth C1 · LIBRE · últimos: 14.6 (22m), 18.4 (18m), 37.1 (28m), 22.5 (20m)
     - pierde minutos: Yanic Konan Niederhäuser C depth C3 · LIBRE · últimos: 17.4 (20m), 18.2 (20m)
     - pierde minutos: Keaton Wagler PG/SG depth PG2 · LIBRE · últimos: 23.6 (26m), 30.3 (24m), 20.6 (28m), 15.0 (31m)
-- Landry Shamet NYK (LIBRE): Out → Day-To-Day
-    - pierde minutos: Mikal Bridges PF/SF/SG depth SF1 · de Magic Wonder Year · últimos: 11.7 (32m), 37.0 (35m), 37.7 (36m)
-    - pierde minutos: Jalen Brunson PG depth PG1 · de Brunson Burner · últimos: 43.2 (39m), 35.2 (37m)
-    - pierde minutos: Karl-Anthony Towns C/PF depth C1 · de Winning Time · últimos: 38.2 (36m), 48.0 (33m), 55.8 (36m)
-    - pierde minutos: Josh Hart PF/SF/SG depth SG1 · de Magic Wonder Year · últimos: 29.8 (35m), 28.4 (32m), 29.6 (35m)
 - Adou Thiero LAL (LIBRE): Out → Day-To-Day
     - pierde minutos: Jake LaRavia SF/SG depth PF1 · LIBRE · últimos: 17.8 (28m), 21.9 (34m), 23.9 (37m), 19.5 (33m)
     - pierde minutos: Quentin Grimes SF/SG depth SG2 · LIBRE · últimos: 25.3 (32m), 17.9 (31m), 42.1 (37m), 4.6 (20m)
@@ -95,5 +118,31 @@ Cambios desde 2026-12-22T03:28:15Z (generado 2026-12-22T19:52:25Z)
     - pierde minutos: Kelly Oubre Jr. PF/SF depth SF2 · de Levy heat 🔥 · últimos: 44.9 (30m), 15.6 (24m), 23.2 (26m), 21.6 (29m)
     - pierde minutos: Andrew Nembhard PG/SG depth PG1 · de Shalommeyer · últimos: 19.4 (29m), 31.5 (37m), 43.0 (33m), 30.9 (37m)
     - pierde minutos: Pascal Siakam C/PF/SF depth PF1 · de Shalommeyer · últimos: 22.4 (23m), 24.7 (36m), 35.5 (36m), 35.0 (36m)
+- Victor Wembanyama SAS (de LatinBet24): Out → sano
+    - pierde minutos: Luke Kornet C depth C2 · LIBRE · últimos: 10.8 (12m), 3.6 (13m), 16.5 (22m)
+    - pierde minutos: Carter Bryant PF/SF depth SF2 · LIBRE · últimos: 16.4 (28m), 8.0 (20m), 24.4 (30m), 43.1 (27m)
+    - pierde minutos: Julian Champagnie PF/SF/SG depth SF1 · de Brunson Burner · últimos: 23.4 (31m), 26.0 (31m), 41.3 (33m), 23.4 (35m)
+    - pierde minutos: Dylan Harper PG/SF/SG depth PG1 · de Boozer Beater · últimos: 32.3 (32m), 38.6 (32m), 28.9 (34m), 47.5 (32m)
+- Trey Murphy III BKN (de Brunson Burner): Out → sano
+    - pierde minutos: Egor Dëmin PG/SG depth SG2 · de White · últimos: 22.0 (21m), 40.2 (25m), 28.4 (30m)
+    - pierde minutos: Tyler Bilodeau PF/SF depth PF8 · LIBRE · últimos: 42.2 (32m)
+    - pierde minutos: Joshua Jefferson PF/SF depth PF7 · LIBRE · últimos: 21.3 (26m)
+    - pierde minutos: Julius Randle C/PF depth PF1 · de White · últimos: 41.5 (35m), 39.3 (37m), 35.6 (38m), 16.5 (22m)
+- Devin Vassell SAS (de Shalommeyer): Out → sano
+    - pierde minutos: Tobias Harris PF depth PF2 · LIBRE · últimos: 25.2 (22m), 28.9 (23m), 27.6 (26m)
+    - pierde minutos: Carter Bryant PF/SF depth SF2 · LIBRE · últimos: 16.4 (28m), 8.0 (20m), 24.4 (30m), 43.1 (27m)
+    - pierde minutos: Julian Champagnie PF/SF/SG depth SF1 · de Brunson Burner · últimos: 23.4 (31m), 26.0 (31m), 41.3 (33m), 23.4 (35m)
+    - pierde minutos: Dylan Harper PG/SF/SG depth PG1 · de Boozer Beater · últimos: 32.3 (32m), 38.6 (32m), 28.9 (34m), 47.5 (32m)
+- Mikel Brown Jr. BKN (de Boozer Beater): Out → sano
+    - pierde minutos: Tyler Bilodeau PF/SF depth PF8 · LIBRE · últimos: 42.2 (32m)
+    - pierde minutos: Jordan Poole PG/SG depth PG2 · LIBRE · últimos: 10.4 (16m), 12.4 (20m), 4.7 (16m), 22.6 (18m)
+    - pierde minutos: Joshua Jefferson PF/SF depth PF7 · LIBRE · últimos: 21.3 (26m)
+    - pierde minutos: Trey Murphy III SF/SG depth SG1 · de Brunson Burner · últimos: 31.5 (33m), 30.0 (35m), 33.0 (33m)
+- Kyle Kuzma MIL (LIBRE): Out → sano
+    - pierde minutos: Ousmane Dieng PF/SF/SG depth PF2 · LIBRE · últimos: 28.0 (27m), 8.2 (18m), 31.9 (24m), 23.8 (27m)
+    - pierde minutos: Brayden Burries PG/SG depth PG2 · de Shalommeyer · últimos: 36.6 (27m), 35.6 (38m), 21.2 (33m), 26.5 (33m)
+    - pierde minutos: Pete Nance C/PF/SF depth C2 · LIBRE · últimos: 13.0 (30m), 7.9 (16m), 6.7 (20m), 9.6 (30m)
+    - pierde minutos: Kel'el Ware C/PF depth C1 · de Cooper Troopers · últimos: 25.3 (28m), 38.1 (36m), 33.2 (32m), 33.0 (25m)
 - Steven Adams HOU (LIBRE): Day-To-Day → sano
+- Tre Johnson WAS (LIBRE): Day-To-Day → sano
 - Will Riley WAS (LIBRE): Day-To-Day → sano
