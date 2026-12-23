@@ -1,5 +1,5 @@
 # Lesiones 2026-12-22 · Benchwarmers
-Cambios desde 2026-12-22T23:45:43Z (generado 2026-12-23T02:48:03Z)
+Cambios desde 2026-12-22T23:45:43Z (generado 2026-12-23T02:53:17Z)
 
 ## Nuevas o agravadas
 - **Dillon Brooks** PHX PF/SF/SG (de Winning Time): Day-To-Day → **Out** · Knee · regreso est. 2026-12-26 (4 días, se pierde 1 juego, 1 de 2 esta semana). Strain
