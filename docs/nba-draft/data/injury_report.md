@@ -1,5 +1,5 @@
 # Lesiones 2026-12-24 · Benchwarmers
-Cambios desde 2026-12-23T23:42:02Z (generado 2026-12-24T16:58:44Z)
+Cambios desde 2026-12-23T23:42:02Z (generado 2026-12-24T19:28:40Z)
 
 ## Nuevas o agravadas
 - **Naji Marshall** DAL PF/SF/SG (LIBRE): Day-To-Day → **Out** · Shoulder · regreso est. 2026-12-26 (2 días, se pierde 0 juegos, 0 de 1 esta semana). Stinger
@@ -22,6 +22,16 @@ Cambios desde 2026-12-23T23:42:02Z (generado 2026-12-24T16:58:44Z)
 - **Zaccharie Risacher** SF · por la baja de Naji Marshall · techo top5 36.7 · p90 31.6 · proy 23.2 · últimos: 21.1 (22m), 27.0 (33m), 35.4 (29m), 23.4 (35m)
 
 ## Mejoran o regresan
+- LeBron James PHI (de Magic Wonder Year): Out → Day-To-Day
+    - pierde minutos: VJ Edgecombe PG/SF/SG depth SG1 · de TIQUITI · últimos: 39.0 (40m), 24.9 (37m), 13.7 (29m)
+    - pierde minutos: Dominick Barlow C/PF depth PF2 · LIBRE · últimos: 10.8 (18m), 6.4 (14m), 8.2 (13m)
+    - pierde minutos: Tyrese Maxey PG/SG depth PG1 · de Shalommeyer · últimos: 44.4 (33m), 28.7 (36m), 28.2 (31m)
+    - pierde minutos: Dean Wade PF/SF depth SF2 · LIBRE · últimos: 17.0 (23m), 12.7 (21m), 19.0 (23m)
+- Terrence Shannon Jr. MIN (LIBRE): Out → Day-To-Day
+    - pierde minutos: LaMelo Ball PG/SG depth PG1 · de Magic Wonder Year · últimos: 42.6 (32m), 63.3 (35m), 24.0 (31m)
+    - pierde minutos: Rudy Gobert C depth C1 · de LatinBet24 · últimos: 28.5 (40m), 39.8 (36m), 57.1 (40m)
+    - pierde minutos: Jaden McDaniels PF/SF depth PF1 · de Shalommeyer · últimos: 49.6 (39m), 20.8 (32m), 20.2 (36m)
+    - pierde minutos: Jonathan Kuminga PF/SF depth SF1 · de Boozer Beater · últimos: 30.9 (37m), 20.7 (29m), 38.6 (37m)
 - Stephen Curry GSW (de Magic Wonder Year): Day-To-Day → sano
 - Ivica Zubac IND (de LatinBet24): Day-To-Day → sano
 - Cedric Coward MEM (de LatinBet24): Day-To-Day → sano
@@ -36,9 +46,9 @@ Cambios desde 2026-12-23T23:42:02Z (generado 2026-12-24T16:58:44Z)
 - Jaylen Wells MEM (LIBRE): Day-To-Day → sano
 - Donte DiVincenzo MIN (LIBRE): Out → sano
     - pierde minutos: LaMelo Ball PG/SG depth PG1 · de Magic Wonder Year · últimos: 42.6 (32m), 63.3 (35m), 24.0 (31m)
+    - pierde minutos: Terrence Shannon Jr. PF/SF/SG depth PG2 · LIBRE · últimos: 19.2 (24m)
     - pierde minutos: Rudy Gobert C depth C1 · de LatinBet24 · últimos: 28.5 (40m), 39.8 (36m), 57.1 (40m)
     - pierde minutos: Jaden McDaniels PF/SF depth PF1 · de Shalommeyer · últimos: 49.6 (39m), 20.8 (32m), 20.2 (36m)
-    - pierde minutos: Jonathan Kuminga PF/SF depth SF1 · de Boozer Beater · últimos: 30.9 (37m), 20.7 (29m), 38.6 (37m)
 - Charles Bassey GSW (LIBRE): Day-To-Day → sano
 - Bones Hyland MIN (de White): Day-To-Day → sano
 - T.J. McConnell IND (LIBRE): Day-To-Day → sano
