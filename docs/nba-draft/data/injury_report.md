@@ -1,5 +1,5 @@
 # Lesiones 2026-12-23 · Benchwarmers
-Cambios desde 2026-12-23T23:42:02Z (generado 2026-12-24T02:47:28Z)
+Cambios desde 2026-12-23T23:42:02Z (generado 2026-12-24T02:54:07Z)
 
 ## Nuevas o agravadas
 - **Nate Ament** MIL PF/SF (LIBRE): Day-To-Day → **Out** · Back · regreso est. 2026-12-27 (4 días, se pierde 1 juego, 1 de 2 esta semana). Ament (back) has been ruled out for Wednesday's meeting with Minnesota, Cameron Ezeir of CBS 58 News reports.
