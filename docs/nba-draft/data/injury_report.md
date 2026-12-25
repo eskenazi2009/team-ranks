@@ -1,5 +1,5 @@
 # Lesiones 2026-12-25 · Benchwarmers
-Cambios desde 2026-12-24T23:24:13Z (generado 2026-12-25T16:59:42Z)
+Cambios desde 2026-12-24T23:24:13Z (generado 2026-12-25T19:15:39Z)
 
 ## Nuevas o agravadas
 - **Luka Dončić** LAL PG (de White): Day-To-Day → **Out** · Quadriceps · regreso est. 2026-12-27 (2 días, se pierde 1 juego, 1 de 2 esta semana). Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.
@@ -20,6 +20,7 @@ Cambios desde 2026-12-24T23:24:13Z (generado 2026-12-25T16:59:42Z)
     - Christian Braun SF/SG depth SG1 · de White · techo top5 41.9 · p90 36.5 · proy 27.1 · últimos: 23.0 (33m), 11.3 (19m), 12.4 (18m)
     - Cameron Johnson PF/SF/SG depth SF1 · de Shalommeyer · techo top5 41.8 · p90 36.4 · proy 25.1 · últimos: 24.0 (29m), 19.1 (20m), 26.0 (20m)
     - Rui Hachimura PF/SF depth PF1 · de Winning Time · techo top5 36.8 · p90 30.1 · proy 31.7 · últimos: 17.2 (33m), 32.8 (22m), 25.2 (30m)
+- **Victor Wembanyama** SAS C (de LatinBet24): sano → **GTD** · Ankle. 
 - **Stephen Curry** GSW PG (de Magic Wonder Year): sano → **Day-To-Day** · Elbow · regreso est. 2026-12-25 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Curry (elbow) is questionable for Friday's game against Denver.
 - **Adem Bona** PHI C (LIBRE): sano → **Day-To-Day** · Hamstring · regreso est. 2026-12-25 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Soreness
 
