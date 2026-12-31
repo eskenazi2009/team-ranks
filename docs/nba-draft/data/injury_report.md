@@ -1,13 +1,43 @@
 # Lesiones 2026-12-31 · Benchwarmers
-Cambios desde 2026-12-31T00:24:23Z (generado 2026-12-31T17:40:18Z)
+Cambios desde 2026-12-31T00:24:23Z (generado 2026-12-31T20:29:22Z)
 
 ## Nuevas o agravadas
-- **Grant Williams** CHA PF (LIBRE): sano → **Out** · Personal · regreso est. 2027-01-02 (2 días, se pierde 1 juego, 1 de 3 esta semana). Williams (personal) has been ruled out for Thursday's game against the Spurs.
+- **Zion Williamson** NOP PF/SF (de Shalommeyer): sano → **Out** · Back · regreso est. 2027-01-02 (2 días, se pierde 1 juego, 1 de 2 esta semana). Williamson (lower back pain) is out for Thursday's game against the Lakers.
+    - Michael Porter Jr. PF/SF/SG depth SF1 · de Brunson Burner · techo top5 62.0 · p90 56.3 · proy 38.6 · últimos: 36.3 (32m), 14.0 (25m)
+    - Derik Queen C/PF depth C2 · LIBRE · techo top5 59.1 · p90 42.7 · proy 32.6 · últimos: 15.0 (15m), 24.3 (20m), 40.0 (21m)
+    - Jeremiah Fears PG/SG depth PG1 · de Boozer Beater · techo top5 54.3 · p90 39.8 · proy 28.0 · últimos: 26.0 (32m), 24.8 (29m), 17.1 (30m)
+    - Saddiq Bey PF/SF depth SG2 · LIBRE · techo top5 53.3 · p90 47.3 · proy 28.8 · últimos: 35.6 (25m), 25.6 (23m)
+    - Jalen Green SF/SG depth SG1 · LIBRE · techo top5 52.8 · p90 47.7 · proy 26.8 · últimos: 12.2 (19m), 17.7 (27m), 24.9 (28m)
+- **OG Anunoby** NYK PF/SF (de Winning Time): sano → **Out** · Toe · regreso est. 2027-01-02 (2 días, se pierde 1 juego, 1 de 2 esta semana). Anunoby (left toe sprain) is out for Thursday's game against the Suns.
+    - Karl-Anthony Towns C/PF depth C1 · de Winning Time · techo top5 66.4 · p90 55.6 · proy 43.2 · últimos: 37.2 (35m), 45.6 (35m), 52.6 (37m)
+    - Jalen Brunson PG depth PG1 · de Brunson Burner · techo top5 64.3 · p90 55.0 · proy 42.3 · últimos: 45.9 (38m), 44.1 (36m), 34.8 (39m)
+    - Josh Hart PF/SF/SG depth SG1 · de Magic Wonder Year · techo top5 53.6 · p90 43.9 · proy 31.0 · últimos: 37.5 (33m), 26.2 (35m), 39.4 (35m)
+    - Mikal Bridges PF/SF/SG depth SF1 · de Magic Wonder Year · techo top5 51.3 · p90 43.2 · proy 21.4 · últimos: 17.7 (38m), 38.0 (36m), 17.2 (33m)
+    - Jose Alvarado PG/SG depth PG2 · LIBRE · techo top5 43.8 · p90 29.8 · proy 12.6 · últimos: 21.1 (24m), 18.4 (16m), 11.9 (13m)
+- **De'Andre Hunter** SAC PF/SF (LIBRE): sano → **Out** · Hip · regreso est. 2027-01-02 (2 días, se pierde 1 juego, 1 de 3 esta semana). Soreness
+    - Malik Monk PG/SG depth SF2 · LIBRE · techo top5 46.4 · p90 34.2 · proy 21.2 · últimos: 10.9 (13m), 33.2 (28m)
+    - Precious Achiuwa C/PF depth PF2 · de White · techo top5 56.1 · p90 40.7 · proy 23.0 · últimos: 18.5 (33m), 15.0 (21m)
+    - Domantas Sabonis C/PF depth C1 · de Shalommeyer · techo top5 50.4 · p90 53.2 · proy 45.7 · últimos: 55.9 (29m), 18.2 (20m)
+    - Zach LaVine SF/SG depth SG1 · de TIQUITI · techo top5 49.0 · p90 46.8 · proy 34.3 · últimos: 35.0 (36m), 13.0 (20m)
+    - Maxime Raynaud C depth C2 · LIBRE · techo top5 48.6 · p90 42.8 · proy 17.6 · últimos: 16.5 (18m), 17.3 (22m)
+- **Jock Landale** ATL C (LIBRE): sano → **Out** · Knee · regreso est. 2027-01-02 (2 días, se pierde 1 juego, 1 de 2 esta semana). Inflammation
+- **Landry Shamet** NYK SF/SG (LIBRE): sano → **Out** · Calf · regreso est. 2027-01-02 (2 días, se pierde 1 juego, 1 de 2 esta semana). Shamet (calf) has been ruled out for Thursday's game at Phoenix.
+- **Grant Williams** CHA PF (LIBRE): sano → **Out** · Personal · regreso est. 2027-01-02 (2 días, se pierde 0 juegos, 0 de 2 esta semana). Williams (personal) has been ruled out for Thursday's game against the Spurs.
 - **Gabe Vincent** SAC PG (LIBRE): Day-To-Day → **Out** · Knee · regreso est. 2027-01-15 (15 días, se pierde 9 juegos, 3 de 3 esta semana). Vincent (knee) is on the inactive list for Thursday's game against the Nets.
+- **Baba Miller** LAC PF/SF (LIBRE): Day-To-Day → **Out** · Foot · regreso est. 2027-01-01 (1 días, se pierde 1 juego, 1 de 3 esta semana). Miller (right foot injury management) is out for Thursday's game against the Cavaliers, Danny Cunningham of Sports Radio 92.3 The Fan Cleveland reports.
+- **Jalen Brunson** NYK PG (de Brunson Burner): sano → **Day-To-Day** · Neck · regreso est. 2026-12-31 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Brunson (neck) is listed as questionable for Thursday's game against the Suns.
+- **Walker Kessler** LAL C (de Cooper Troopers): sano → **Day-To-Day** · Illness · regreso est. 2026-12-31 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Kessler (illness) has been downgraded to questionable for Thursday's game at New Orleans, Trevor Lane of LakersNation.com reports.
 - **VJ Edgecombe** PHI PG/SF/SG (de TIQUITI): sano → **Day-To-Day** · Back · regreso est. 2027-01-01 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Edgecombe (head) did not return to Wednesday's 123-117 loss to Phoenix.
 - **Brandin Podziemski** GSW PG/SG (de White): sano → **Day-To-Day** · Hip · regreso est. 2027-01-02 (2 días, se pierde 0 juegos, 0 de 1 esta semana). Podziemski finished Wednesday's 106-105 win over Houston with 26 points (10-21 FG, 6-11 3Pt), four rebounds, two assists and one steal across 34 minutes.
-- **De'Andre Hunter** SAC PF/SF (LIBRE): sano → **Day-To-Day** · Hip · regreso est. 2026-12-31 (0 días, se pierde 0 juegos, 0 de 3 esta semana). Soreness
-- **T.J. McConnell** IND PG (LIBRE): sano → **Day-To-Day** · Hamstring · regreso est. 2026-12-31 (0 días, se pierde 0 juegos, 0 de 2 esta semana). McConnell (hamstring injury management) is listed as questionable for Thursday's game against the Magic.
+- **Herbert Jones** NOP SF/SG (LIBRE): sano → **Day-To-Day** · Ankle · regreso est. 2026-12-31 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Soreness
+
+## Libres de la liga que ganan minutos hoy
+- **Derik Queen** C/PF · por la baja de Zion Williamson · techo top5 59.1 · p90 42.7 · proy 32.6 · últimos: 15.0 (15m), 24.3 (20m), 40.0 (21m)
+- **Saddiq Bey** PF/SF · por la baja de Zion Williamson · techo top5 53.3 · p90 47.3 · proy 28.8 · últimos: 35.6 (25m), 25.6 (23m)
+- **Jalen Green** SF/SG · por la baja de Zion Williamson · techo top5 52.8 · p90 47.7 · proy 26.8 · últimos: 12.2 (19m), 17.7 (27m), 24.9 (28m)
+- **Maxime Raynaud** C · por la baja de De'Andre Hunter · techo top5 48.6 · p90 42.8 · proy 17.6 · últimos: 16.5 (18m), 17.3 (22m)
+- **Malik Monk** PG/SG · por la baja de De'Andre Hunter · techo top5 46.4 · p90 34.2 · proy 21.2 · últimos: 10.9 (13m), 33.2 (28m)
+- **Jose Alvarado** PG/SG · por la baja de OG Anunoby · techo top5 43.8 · p90 29.8 · proy 12.6 · últimos: 21.1 (24m), 18.4 (16m), 11.9 (13m)
 
 ## Mejoran o regresan
 - Anthony Davis GSW (de LatinBet24): Out → Day-To-Day
@@ -32,9 +62,9 @@ Cambios desde 2026-12-31T00:24:23Z (generado 2026-12-31T17:40:18Z)
     - pierde minutos: Tari Eason SF/SG depth PF2 · de Winning Time · últimos: 24.9 (25m)
 - Michael Porter Jr. NOP (de Brunson Burner): Out → Day-To-Day
     - pierde minutos: Herbert Jones SF/SG depth SF2 · LIBRE · últimos: 2.0 (19m), 25.0 (21m), 6.2 (17m)
-    - pierde minutos: Zion Williamson PF/SF depth PF1 · de Shalommeyer · últimos: 45.8 (39m), 14.6 (30m), 22.0 (32m)
     - pierde minutos: Saddiq Bey PF/SF depth SG2 · LIBRE · últimos: 35.6 (25m), 25.6 (23m)
     - pierde minutos: Jeremiah Fears PG/SG depth PG1 · de Boozer Beater · últimos: 26.0 (32m), 24.8 (29m), 17.1 (30m)
+    - pierde minutos: Derik Queen C/PF depth C2 · LIBRE · últimos: 15.0 (15m), 24.3 (20m), 40.0 (21m)
 - LeBron James PHI (de Magic Wonder Year): Out → Day-To-Day
     - pierde minutos: Dominick Barlow C/PF depth PF2 · de White · últimos: 17.8 (23m), 14.3 (26m), 37.6 (29m), 14.6 (29m)
     - pierde minutos: Tyrese Maxey PG/SG depth PG1 · de Shalommeyer · últimos: 46.8 (37m), 70.0 (39m), 41.9 (23m), 56.0 (38m)
@@ -48,8 +78,8 @@ Cambios desde 2026-12-31T00:24:23Z (generado 2026-12-31T17:40:18Z)
 - Saddiq Bey NOP (LIBRE): Out → Day-To-Day
     - pierde minutos: Jalen Green SF/SG depth SG1 · LIBRE · últimos: 12.2 (19m), 17.7 (27m), 24.9 (28m)
     - pierde minutos: Bennedict Mathurin SF/SG depth SG4 · LIBRE · últimos: 11.7 (10m), 29.1 (25m)
-    - pierde minutos: Zion Williamson PF/SF depth PF1 · de Shalommeyer · últimos: 45.8 (39m), 14.6 (30m), 22.0 (32m)
     - pierde minutos: Jeremiah Fears PG/SG depth PG1 · de Boozer Beater · últimos: 26.0 (32m), 24.8 (29m), 17.1 (30m)
+    - pierde minutos: Michael Porter Jr. PF/SF/SG depth SF1 · de Brunson Burner · últimos: 36.3 (32m), 14.0 (25m)
 - Fred VanVleet HOU (de Magic Wonder Year): Out → Day-To-Day
     - pierde minutos: Marcus Smart PG/SF/SG depth PG2 · LIBRE · últimos: 6.2 (16m), 13.0 (16m), 25.6 (33m)
     - pierde minutos: Alperen Şengün C/PF depth C1 · de Winning Time · últimos: 69.6 (40m), 43.6 (38m), 40.5 (34m)
@@ -66,4 +96,16 @@ Cambios desde 2026-12-31T00:24:23Z (generado 2026-12-31T17:40:18Z)
     - pierde minutos: AJ Dybantsa PF/SF/SG depth SF1 · de Levy heat 🔥 · últimos: 40.1 (34m), 19.3 (32m), 27.4 (32m)
     - pierde minutos: Bub Carrington PG/SG depth PG2 · LIBRE · últimos: 23.9 (23m), 25.8 (26m), 12.7 (24m)
 - Alperen Şengün HOU (de Winning Time): Day-To-Day → sano
+- Darius Garland LAC (de Shalommeyer): Out → sano
+    - pierde minutos: Jalen Pickett PG/SG depth PG2 · LIBRE · últimos: 28.1 (25m), 14.1 (21m), 20.6 (15m)
+    - pierde minutos: Max Strus PF/SF depth SF2 · LIBRE · últimos: 10.6 (20m), 35.8 (33m), 29.0 (31m)
+    - pierde minutos: Keaton Wagler PG/SG depth SG2 · LIBRE · últimos: 14.3 (17m), 35.5 (24m), 28.1 (29m)
+    - pierde minutos: Cam Christie SF/SG depth SG6 · LIBRE · últimos: 6.7 (9m), 15.9 (30m)
+- Keegan Murray SAC (LIBRE): Out → sano
+    - pierde minutos: Precious Achiuwa C/PF depth PF2 · de White · últimos: 18.5 (33m), 15.0 (21m)
+    - pierde minutos: Darius Acuff Jr. PG/SG depth PG1 · de TIQUITI · últimos: 46.5 (36m), 28.7 (30m)
+    - pierde minutos: Malik Monk PG/SG depth SF2 · LIBRE · últimos: 10.9 (13m), 33.2 (28m)
+    - pierde minutos: Zach LaVine SF/SG depth SG1 · de TIQUITI · últimos: 35.0 (36m), 13.0 (20m)
+- Keaton Wagler LAC (LIBRE): Day-To-Day → sano
+- Cameron Carr LAL (LIBRE): Day-To-Day → sano
 - Will Richard GSW (LIBRE): Day-To-Day → sano
