@@ -1,7 +1,19 @@
 # Lesiones 2027-01-01 · Benchwarmers
-Cambios desde 2027-01-01T03:05:04Z (generado 2027-01-01T17:53:45Z)
+Cambios desde 2027-01-01T03:05:04Z (generado 2027-01-01T20:46:23Z)
 
 ## Nuevas o agravadas
+- **Jayson Tatum** BOS PF/SF (de Cooper Troopers): Day-To-Day → **Out** · Rest · regreso est. 2027-01-02 (1 días, se pierde 1 juego, 1 de 2 esta semana). Tatum (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.
+    - Derrick White PG/SG depth PG1 · de TIQUITI · techo top5 58.2 · p90 51.9 · proy 30.6 · últimos: 34.2 (23m), 27.1 (33m), 17.1 (28m)
+    - Paul George PF/SF/SG depth PF1 · de White · techo top5 57.9 · p90 57.2 · proy 38.2 · últimos: 14.6 (25m), 52.6 (35m), 40.5 (33m)
+    - Payton Pritchard PG/SG depth PG2 · de Brunson Burner · techo top5 53.2 · p90 47.8 · proy 25.7 · últimos: 30.4 (27m), 45.1 (34m), 41.0 (35m)
+    - Baylor Scheierman PF/SF/SG depth SF2 · LIBRE · techo top5 40.1 · p90 29.5 · proy 17.4 · últimos: 22.3 (16m), 20.8 (16m), 15.6 (26m)
+    - Neemias Queta C depth C1 · LIBRE · techo top5 49.1 · p90 40.1 · proy 24.2 · últimos: 34.3 (28m), 27.9 (23m), 24.0 (20m)
+- **Darius Garland** LAC PG (de Shalommeyer): sano → **Out** · Ankle · regreso est. 2027-01-03 (2 días, se pierde 1 juego, 1 de 2 esta semana). Garland has been ruled out for Friday's game against the Raptors due to a left ankle sprain, Ohm Youngmisuk of ESPN reports.
+    - Brandon Ingram PF/SF/SG depth SG1 · de TIQUITI · techo top5 55.2 · p90 48.4 · proy 35.1 · últimos: 19.2 (29m), 33.8 (35m), 16.0 (24m)
+    - Aaron Gordon C/PF depth PF1 · LIBRE · techo top5 50.8 · p90 44.5 · proy 29.5 · últimos: 19.7 (22m), 29.9 (30m), 35.5 (29m), 18.2 (21m)
+    - Brook Lopez C depth C1 · LIBRE · techo top5 43.2 · p90 36.0 · proy 20.9 · últimos: 25.4 (22m), 42.8 (35m), 17.4 (23m), 17.8 (18m)
+    - Max Strus PF/SF depth SF2 · LIBRE · techo top5 33.8 · p90 40.1 · proy 24.4 · últimos: 10.6 (20m), 35.8 (33m), 29.0 (31m), 21.1 (23m)
+    - Isaiah Jackson C depth C4 · LIBRE · techo top5 36.2 · p90 30.4 · proy 17.9 · últimos: 10.1 (10m)
 - **Stephon Castle** SAS PG/SF/SG (de Winning Time): sano → **Out** · Rest · regreso est. 2027-01-03 (2 días, se pierde 1 juego, 1 de 2 esta semana). Castle is out for Friday's game against the Wizards due to rest.
     - Victor Wembanyama C depth C1 · de LatinBet24 · techo top5 78.0 · p90 74.8 · proy 60.7 · últimos: 64.6 (35m), 54.8 (28m), 62.1 (28m)
     - Harrison Barnes C/PF depth SG2 · LIBRE · techo top5 39.8 · p90 29.7 · proy 14.3 · últimos: 13.4 (18m)
@@ -14,12 +26,27 @@ Cambios desde 2027-01-01T03:05:04Z (generado 2027-01-01T17:53:45Z)
     - Carter Bryant PF/SF depth SF2 · LIBRE · techo top5 30.4 · p90 20.6 · proy 16.9 · últimos: 10.8 (16m), 31.4 (25m), 27.1 (21m), 11.5 (27m)
     - Harrison Barnes C/PF depth SG2 · LIBRE · techo top5 39.8 · p90 29.7 · proy 14.3 · últimos: 13.4 (18m)
     - Tobias Harris PF/SF depth PF2 · LIBRE · techo top5 39.0 · p90 36.8 · proy 22.9 · últimos: 26.1 (22m), 27.9 (28m), 23.9 (25m), 18.8 (21m)
+- **Mitchell Robinson** BOS C (LIBRE): Day-To-Day → **Out** · Rest · regreso est. 2027-01-02 (1 días, se pierde 1 juego, 1 de 2 esta semana). Robinson (rest) is out for Friday's game against the Jazz, Bobby Krivitsky of Forbes.com reports.
+    - Neemias Queta C depth C1 · LIBRE · techo top5 49.1 · p90 40.1 · proy 24.2 · últimos: 34.3 (28m), 27.9 (23m), 24.0 (20m)
+    - Derrick White PG/SG depth PG1 · de TIQUITI · techo top5 58.2 · p90 51.9 · proy 30.6 · últimos: 34.2 (23m), 27.1 (33m), 17.1 (28m)
+    - Paul George PF/SF/SG depth PF1 · de White · techo top5 57.9 · p90 57.2 · proy 38.2 · últimos: 14.6 (25m), 52.6 (35m), 40.5 (33m)
+    - Payton Pritchard PG/SG depth PG2 · de Brunson Burner · techo top5 53.2 · p90 47.8 · proy 25.7 · últimos: 30.4 (27m), 45.1 (34m), 41.0 (35m)
+    - Sam Hauser PF/SF depth PF2 · LIBRE · techo top5 41.0 · p90 33.1 · proy 19.7 · últimos: 4.2 (15m), 12.9 (17m), 12.6 (18m)
+- **Devin Carter** BOS PG/SG (LIBRE): Day-To-Day → **Out** · Wrist · regreso est. 2027-01-02 (1 días, se pierde 1 juego, 1 de 2 esta semana). Sprain
+- **Baba Miller** LAC PF/SF (LIBRE): Day-To-Day → **Out** · Foot · regreso est. 2027-01-03 (2 días, se pierde 1 juego, 1 de 2 esta semana). Miller (foot) is out for Friday's game against Toronto.
 - **Marcus Smart** HOU PG/SF/SG (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2027-01-01 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Smart is questionable for Friday's game against the Mavericks due to an illness.
 - **Jordan Clarkson** NYK SF/SG (LIBRE): sano → **Day-To-Day** · Foot · regreso est. 2027-01-02 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Clarkson (foot) won't return to Thursday's game against Phoenix. He finished with three points (1-4 FG, 1-2 FT), one rebound and one assist over 12 minutes.
 
 ## Libres de la liga que ganan minutos hoy
+- **Aaron Gordon** C/PF · por la baja de Darius Garland · techo top5 50.8 · p90 44.5 · proy 29.5 · últimos: 19.7 (22m), 29.9 (30m), 35.5 (29m), 18.2 (21m)
+- **Neemias Queta** C · por la baja de Jayson Tatum · techo top5 49.1 · p90 40.1 · proy 24.2 · últimos: 34.3 (28m), 27.9 (23m), 24.0 (20m)
+- **Brook Lopez** C · por la baja de Darius Garland · techo top5 43.2 · p90 36.0 · proy 20.9 · últimos: 25.4 (22m), 42.8 (35m), 17.4 (23m), 17.8 (18m)
+- **Sam Hauser** PF/SF · por la baja de Mitchell Robinson · techo top5 41.0 · p90 33.1 · proy 19.7 · últimos: 4.2 (15m), 12.9 (17m), 12.6 (18m)
+- **Baylor Scheierman** PF/SF/SG · por la baja de Jayson Tatum · techo top5 40.1 · p90 29.5 · proy 17.4 · últimos: 22.3 (16m), 20.8 (16m), 15.6 (26m)
 - **Harrison Barnes** C/PF · por la baja de Stephon Castle · techo top5 39.8 · p90 29.7 · proy 14.3 · últimos: 13.4 (18m)
 - **Tobias Harris** PF/SF · por la baja de Stephon Castle · techo top5 39.0 · p90 36.8 · proy 22.9 · últimos: 26.1 (22m), 27.9 (28m), 23.9 (25m), 18.8 (21m)
+- **Isaiah Jackson** C · por la baja de Darius Garland · techo top5 36.2 · p90 30.4 · proy 17.9 · últimos: 10.1 (10m)
+- **Max Strus** PF/SF · por la baja de Darius Garland · techo top5 33.8 · p90 40.1 · proy 24.4 · últimos: 10.6 (20m), 35.8 (33m), 29.0 (31m), 21.1 (23m)
 - **Carter Bryant** PF/SF · por la baja de Julian Champagnie · techo top5 30.4 · p90 20.6 · proy 16.9 · últimos: 10.8 (16m), 31.4 (25m), 27.1 (21m), 11.5 (27m)
 
 ## Mejoran o regresan
