@@ -1,21 +1,102 @@
-# Lesiones 2027-01-01 · Benchwarmers
-Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T02:51:55Z)
+# Lesiones 2027-01-02 · Benchwarmers
+Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T16:44:34Z)
 
 ## Nuevas o agravadas
-- **Kris Dunn** DEN PG/SG (LIBRE): sano → **Out** · Suspension · regreso est. 2027-01-03 (2 días, se pierde 1 juego, 1 de 2 esta semana). Dunn (suspension) won't play in Saturday's game versus the Knicks.
-    - Nikola Jokić C depth C1 · de TIQUITI · techo top5 93.0 · p90 87.0 · proy 65.7 · últimos: 69.8 (36m), 57.4 (30m), 47.4 (36m), 38.5 (30m)
-    - Jamal Murray PG/SG depth PG1 · de LatinBet24 · techo top5 69.3 · p90 62.6 · proy 43.6 · últimos: 51.1 (37m), 53.3 (37m), 45.3 (37m), 47.8 (37m)
-    - Christian Braun SF/SG depth SG1 · de White · techo top5 41.9 · p90 36.5 · proy 27.1 · últimos: 17.6 (30m), 24.8 (20m), 34.3 (35m), 34.2 (37m)
-    - Cameron Johnson PF/SF/SG depth SF1 · de Shalommeyer · techo top5 41.8 · p90 36.4 · proy 25.1 · últimos: 30.0 (32m), 12.6 (28m), 1.7 (25m), 50.0 (35m)
+- **Kris Dunn** DEN PG/SG (LIBRE): sano → **Out** · Suspension · regreso est. 2027-01-03 (1 días, se pierde 1 juego, 1 de 2 esta semana). Dunn (suspension) won't play in Saturday's game versus the Knicks.
+    - Nikola Jokić C depth C1 · de TIQUITI · techo top5 93.0 · p90 87.0 · proy 65.7 · últimos: 57.4 (30m), 47.4 (36m), 38.5 (30m)
+    - Jamal Murray PG/SG depth PG1 · de LatinBet24 · techo top5 69.3 · p90 62.6 · proy 43.6 · últimos: 53.3 (37m), 45.3 (37m), 47.8 (37m)
+    - Christian Braun SF/SG depth SG1 · de White · techo top5 41.9 · p90 36.5 · proy 27.1 · últimos: 24.8 (20m), 34.3 (35m), 34.2 (37m)
+    - Cameron Johnson PF/SF/SG depth SF1 · de Shalommeyer · techo top5 41.8 · p90 36.4 · proy 25.1 · últimos: 12.6 (28m), 1.7 (25m), 50.0 (35m)
     - Tyus Jones PG depth PG4 · LIBRE · techo top5 25.3 · p90 19.3 · proy 10.3 · últimos: 0.0 (3m), 0.0 (3m)
-- **Ja Morant** POR PG/SG (de Boozer Beater): sano → **Day-To-Day** · Illness · regreso est. 2027-01-02 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Morant (illness) is listed as questionable for Saturday's game versus Boston.
-- **Collin Murray-Boyles** TOR C/PF (de Magic Wonder Year): sano → **GTD** · Hand. 
-- **Paul Reed** DET C/PF (LIBRE): sano → **Day-To-Day** · Head · regreso est. 2027-01-03 (2 días, se pierde 1 juego, 1 de 2 esta semana). Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.
-- **Jalen Pickett** LAC PG/SG (LIBRE): sano → **Day-To-Day** · Calf · regreso est. 2027-01-03 (2 días, se pierde 1 juego, 1 de 2 esta semana). Bruise
+- **Paul George** BOS PF/SF/SG (de White): sano → **Day-To-Day** · Arm · regreso est. 2027-01-02 (0 días, se pierde 0 juegos, 0 de 1 esta semana). George stated his arm feels "fine" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.
+- **Ja Morant** POR PG/SG (de Boozer Beater): sano → **Day-To-Day** · Illness · regreso est. 2027-01-02 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Morant (illness) is listed as questionable for Saturday's game versus Boston.
+- **Paul Reed** DET C/PF (LIBRE): sano → **Day-To-Day** · Head · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.
+- **Craig Porter Jr.** CLE PG/SG (LIBRE): sano → **Day-To-Day** · Illness · regreso est. 2027-01-02 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Porter (illness) has been downgraded to questionable for Saturday's game against the Hornets.
+- **Jalen Pickett** LAC PG/SG (LIBRE): sano → **Day-To-Day** · Calf · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Bruise
 
 ## Libres de la liga que ganan minutos hoy
 - **Tyus Jones** PG · por la baja de Kris Dunn · techo top5 25.3 · p90 19.3 · proy 10.3 · últimos: 0.0 (3m), 0.0 (3m)
 
 ## Mejoran o regresan
+- Jayson Tatum BOS (de Cooper Troopers): Out → Day-To-Day
+    - pierde minutos: Baylor Scheierman PF/SF/SG depth SF2 · LIBRE · últimos: 20.8 (16m), 15.6 (26m), 12.5 (31m)
+    - pierde minutos: Payton Pritchard PG/SG depth PG2 · de Brunson Burner · últimos: 45.1 (34m), 41.0 (35m), 25.8 (31m)
+    - pierde minutos: Paul George PF/SF/SG depth PF1 · de White · últimos: 52.6 (35m), 40.5 (33m), 52.6 (35m)
+    - pierde minutos: Derrick White PG/SG depth PG1 · de TIQUITI · últimos: 27.1 (33m), 17.1 (28m), 52.3 (37m)
+- Cooper Flagg DAL (de Cooper Troopers): Out → Day-To-Day
+    - pierde minutos: Zaccharie Risacher SF/SG depth SF2 · LIBRE · últimos: 7.9 (20m), 25.3 (27m), 30.4 (34m)
+    - pierde minutos: Naji Marshall PF/SF/SG depth SF3 · LIBRE · últimos: 15.7 (15m), 28.6 (24m), 17.6 (27m)
+    - pierde minutos: Santi Aldama PF/SF depth PF2 · de Brunson Burner · últimos: 24.6 (26m), 37.0 (32m), 41.9 (34m)
+    - pierde minutos: Marcus Sasser PG depth PG5 · LIBRE · últimos: 31.2 (28m)
+- Stephon Castle SAS (de Winning Time): Out → Day-To-Day
+    - pierde minutos: Harrison Barnes C/PF depth SG2 · LIBRE · últimos: 13.4 (18m), 9.7 (20m)
+    - pierde minutos: Carter Bryant PF/SF depth SF2 · LIBRE · últimos: 31.4 (25m), 27.1 (21m), 11.5 (27m), 26.0 (23m)
+    - pierde minutos: Tobias Harris PF/SF depth PF2 · LIBRE · últimos: 27.9 (28m), 23.9 (25m), 18.8 (21m), 26.4 (18m)
+    - pierde minutos: Dylan Harper PG/SF/SG depth PG1 · de Boozer Beater · últimos: 50.8 (28m), 40.2 (33m), 22.7 (31m), 53.8 (32m)
+- VJ Edgecombe PHI (de TIQUITI): Out → Day-To-Day
+    - pierde minutos: Kentavious Caldwell-Pope PG/SG depth SG2 · LIBRE · últimos: 9.7 (21m), 0.0 (9m), 18.7 (24m)
+    - pierde minutos: Jaylen Brown PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 25.1 (31m), 55.7 (37m), 43.3 (39m)
+    - pierde minutos: Dominick Barlow C/PF depth PF2 · LIBRE · últimos: 14.3 (26m), 37.6 (29m), 14.6 (29m), 12.0 (19m)
+    - pierde minutos: Tyrese Maxey PG/SG depth PG1 · de Shalommeyer · últimos: 70.0 (39m), 41.9 (23m), 56.0 (38m), 49.3 (35m)
+- Ace Bailey UTA (de Magic Wonder Year): Out → Day-To-Day
+    - pierde minutos: Lauri Markkanen C/PF/SF depth SF1 · de TIQUITI · últimos: 35.6 (37m), 45.3 (38m), 41.1 (35m), 21.4 (34m)
+    - pierde minutos: Keyonte George PG/SG depth PG1 · de Cooper Troopers · últimos: 30.6 (35m), 43.2 (38m), 41.3 (37m), 27.1 (28m)
+    - pierde minutos: Jaxson Hayes C/PF depth C2 · LIBRE · últimos: 22.7 (26m), 24.8 (27m)
+    - pierde minutos: Mo Bamba C depth C5 · LIBRE · últimos: 24.9 (28m), 23.3 (25m)
+- Jakob Poeltl TOR (de Levy heat 🔥): Out → Day-To-Day
+    - pierde minutos: RJ Barrett PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 45.3 (38m), 36.3 (36m), 49.0 (36m), 39.5 (26m)
+    - pierde minutos: Allen Graves C/PF/SF depth PF2 · LIBRE · últimos: 20.4 (29m), 14.0 (18m), 13.9 (25m), 33.8 (31m)
+    - pierde minutos: Ja'Kobe Walter SF/SG depth SG1 · LIBRE · últimos: 12.7 (37m), 14.2 (21m), 20.3 (37m), 26.8 (32m)
+    - pierde minutos: Jamal Shead PG/SG depth PG2 · de White · últimos: 7.4 (17m), 14.1 (25m), 38.0 (34m), 17.9 (19m)
+- Daniel Gafford DAL (de Boozer Beater): Out → Day-To-Day
+    - pierde minutos: Santi Aldama PF/SF depth PF2 · de Brunson Burner · últimos: 24.6 (26m), 37.0 (32m), 41.9 (34m)
+    - pierde minutos: Cooper Flagg PG/SF/SG depth SF1 · de Cooper Troopers · últimos: 71.9 (40m), 91.2 (37m)
+    - pierde minutos: Marcus Sasser PG depth PG5 · LIBRE · últimos: 31.2 (28m)
+    - pierde minutos: Zaccharie Risacher SF/SG depth SF2 · LIBRE · últimos: 7.9 (20m), 25.3 (27m), 30.4 (34m)
+- Julian Champagnie SAS (LIBRE): Out → Day-To-Day
+    - pierde minutos: Carter Bryant PF/SF depth SF2 · LIBRE · últimos: 31.4 (25m), 27.1 (21m), 11.5 (27m), 26.0 (23m)
+    - pierde minutos: Tobias Harris PF/SF depth PF2 · LIBRE · últimos: 27.9 (28m), 23.9 (25m), 18.8 (21m), 26.4 (18m)
+    - pierde minutos: Dylan Harper PG/SF/SG depth PG1 · de Boozer Beater · últimos: 50.8 (28m), 40.2 (33m), 22.7 (31m), 53.8 (32m)
+    - pierde minutos: Stephon Castle PG/SF/SG depth SG1 · de Winning Time · últimos: 35.8 (28m), 41.2 (29m), 62.4 (35m)
+- Jaxson Hayes UTA (LIBRE): Out → Day-To-Day
+    - pierde minutos: Mo Bamba C depth C5 · LIBRE · últimos: 24.9 (28m), 23.3 (25m)
+    - pierde minutos: Ace Bailey PF/SF/SG depth SF2 · de Magic Wonder Year · últimos: 29.8 (33m), 31.2 (32m), 23.3 (32m)
+    - pierde minutos: Lauri Markkanen C/PF/SF depth SF1 · de TIQUITI · últimos: 35.6 (37m), 45.3 (38m), 41.1 (35m), 21.4 (34m)
+    - pierde minutos: Keyonte George PG/SG depth PG1 · de Cooper Troopers · últimos: 30.6 (35m), 43.2 (38m), 41.3 (37m), 27.1 (28m)
+- Marcus Smart HOU (LIBRE): Out → Day-To-Day
+    - pierde minutos: Fred VanVleet PG depth PG1 · de Magic Wonder Year · últimos: 18.5 (31m), 15.9 (30m), 12.7 (34m)
+    - pierde minutos: Amen Thompson PG/SF/SG depth SG1 · de Levy heat 🔥 · últimos: 30.0 (32m), 37.6 (37m), 32.9 (38m), 37.1 (39m)
+    - pierde minutos: Alperen Şengün C/PF depth C1 · de Winning Time · últimos: 69.6 (40m), 43.6 (38m), 40.5 (34m), 31.9 (34m)
+    - pierde minutos: Kevin Durant PF/SF depth SF1 · de Boozer Beater · últimos: 27.3 (36m), 29.1 (33m), 29.8 (35m)
+- Mitchell Robinson BOS (LIBRE): Out → Day-To-Day
+    - pierde minutos: Payton Pritchard PG/SG depth PG2 · de Brunson Burner · últimos: 45.1 (34m), 41.0 (35m), 25.8 (31m)
+    - pierde minutos: Neemias Queta C depth C1 · LIBRE · últimos: 27.9 (23m), 24.0 (20m), 16.5 (19m)
+    - pierde minutos: Jayson Tatum PF/SF depth SF1 · de Cooper Troopers · últimos: 34.3 (34m), 50.2 (35m)
+    - pierde minutos: Paul George PF/SF/SG depth PF1 · de White · últimos: 52.6 (35m), 40.5 (33m), 52.6 (35m)
+- Caleb Martin DAL (LIBRE): Out → Day-To-Day
+    - pierde minutos: Santi Aldama PF/SF depth PF2 · de Brunson Burner · últimos: 24.6 (26m), 37.0 (32m), 41.9 (34m)
+    - pierde minutos: Cooper Flagg PG/SF/SG depth SF1 · de Cooper Troopers · últimos: 71.9 (40m), 91.2 (37m)
+    - pierde minutos: Max Christie SF/SG depth SG2 · LIBRE · últimos: 16.6 (22m), 13.6 (19m), 7.4 (14m)
+    - pierde minutos: Marcus Sasser PG depth PG5 · LIBRE · últimos: 31.2 (28m)
+- Devin Carter BOS (LIBRE): Out → Day-To-Day
+    - pierde minutos: Payton Pritchard PG/SG depth PG2 · de Brunson Burner · últimos: 45.1 (34m), 41.0 (35m), 25.8 (31m)
+    - pierde minutos: Derrick White PG/SG depth PG1 · de TIQUITI · últimos: 27.1 (33m), 17.1 (28m), 52.3 (37m)
+    - pierde minutos: Jayson Tatum PF/SF depth SF1 · de Cooper Troopers · últimos: 34.3 (34m), 50.2 (35m)
+    - pierde minutos: Paul George PF/SF/SG depth PF1 · de White · últimos: 52.6 (35m), 40.5 (33m), 52.6 (35m)
+- Will Riley WAS (de Brunson Burner): Out → Day-To-Day
+    - pierde minutos: John Ukomadu PF/SF depth PF6 · LIBRE · últimos: 20.7 (17m), 26.3 (14m), 18.4 (26m), 19.0 (21m)
+    - pierde minutos: AJ Dybantsa PF/SF/SG depth SF1 · de Levy heat 🔥 · últimos: 40.1 (34m), 19.3 (32m), 27.4 (32m), 36.6 (36m)
+    - pierde minutos: Trae Young PG depth PG1 · de TIQUITI · últimos: 41.0 (34m), 55.5 (34m), 32.7 (32m), 30.6 (33m)
+    - pierde minutos: Bilal Coulibaly PF/SF depth SF2 · LIBRE · últimos: 9.2 (19m), 10.2 (20m), 15.9 (30m), 35.5 (29m)
+- Kentavious Caldwell-Pope PHI (LIBRE): Out → Day-To-Day
+    - pierde minutos: VJ Edgecombe PG/SF/SG depth SG1 · de TIQUITI · últimos: 33.0 (37m), 38.8 (30m), 17.8 (28m)
+    - pierde minutos: Jaylen Brown PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 25.1 (31m), 55.7 (37m), 43.3 (39m)
+    - pierde minutos: Dominick Barlow C/PF depth PF2 · LIBRE · últimos: 14.3 (26m), 37.6 (29m), 14.6 (29m), 12.0 (19m)
+    - pierde minutos: Tyrese Maxey PG/SG depth PG1 · de Shalommeyer · últimos: 70.0 (39m), 41.9 (23m), 56.0 (38m), 49.3 (35m)
+- Baba Miller LAC (LIBRE): Out → Day-To-Day
+    - pierde minutos: Aaron Gordon C/PF depth PF1 · LIBRE · últimos: 29.9 (30m), 35.5 (29m), 18.2 (21m), 20.8 (20m)
+    - pierde minutos: Max Strus PF/SF depth SF2 · LIBRE · últimos: 35.8 (33m), 29.0 (31m), 21.1 (23m), 21.4 (27m)
+    - pierde minutos: Keaton Wagler PG/SG depth SG2 · LIBRE · últimos: 35.5 (24m), 28.1 (29m), 27.7 (21m), 36.8 (30m)
+    - pierde minutos: Gradey Dick SF/SG depth SF3 · LIBRE · últimos: 23.8 (21m), 3.5 (15m), 15.4 (24m), 20.9 (23m)
 - Dejounte Murray PHX (de TIQUITI): Day-To-Day → sano
 - Grant Williams CHA (LIBRE): Day-To-Day → sano
