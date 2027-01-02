@@ -1,31 +1,48 @@
 # Lesiones 2027-01-02 · Benchwarmers
-Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T18:55:34Z)
+Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T21:02:53Z)
 
 ## Nuevas o agravadas
-- **Jarrett Allen** CLE C (de Shalommeyer): Day-To-Day → **Out** · Knee · regreso est. 2027-01-02 (0 días, se pierde 0 juegos, 0 de 2 esta semana). Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.
-    - James Harden PG depth PG1 · de White · techo top5 74.7 · p90 57.0 · proy 38.9 · últimos: 47.5 (36m), 39.0 (36m), 32.6 (36m), 29.0 (17m)
-    - Donovan Mitchell PG/SF/SG depth SG1 · de Boozer Beater · techo top5 65.8 · p90 60.6 · proy 44.7 · últimos: 51.3 (37m), 40.1 (36m), 63.1 (35m), 7.7 (16m)
-    - Evan Mobley C/PF depth PF1 · de Brunson Burner · techo top5 61.2 · p90 53.8 · proy 40.0 · últimos: 36.2 (33m), 42.1 (34m), 51.0 (32m), 12.9 (14m)
-    - Peyton Watson PF/SF depth SF2 · LIBRE · techo top5 54.7 · p90 45.5 · proy 25.6 · últimos: 11.6 (23m), 28.0 (30m), 20.3 (28m), 6.0 (14m)
-    - Jaylon Tyson PF/SF/SG depth PF2 · LIBRE · techo top5 46.8 · p90 39.6 · proy 20.2 · últimos: 5.2 (8m)
+- **Pascal Siakam** IND C/PF/SF (de Shalommeyer): sano → **Out** · Personal · regreso est. 2027-01-04 (2 días, se pierde 1 juego, 1 de 1 esta semana). Siakam (personal) has been ruled out for Saturday's game against Minnesota.
+    - Andrew Nembhard PG/SG depth PG1 · de Shalommeyer · techo top5 55.0 · p90 46.9 · proy 28.1 · últimos: 27.8 (31m), 9.9 (26m), 22.5 (33m), 18.3 (24m)
+    - Ivica Zubac C depth C1 · de LatinBet24 · techo top5 48.1 · p90 43.8 · proy 35.8 · últimos: 34.8 (34m), 28.2 (25m), 25.2 (25m), 33.0 (27m)
+    - Jarace Walker PF/SF depth PF4 · LIBRE · techo top5 44.1 · p90 37.5 · proy 21.3 · últimos: 22.8 (23m), 8.0 (5m)
+    - Obi Toppin PF/SF depth PF2 · LIBRE · techo top5 37.1 · p90 38.6 · proy 19.4 · últimos: 9.9 (17m), 23.8 (23m), 31.6 (21m), 15.3 (18m)
+    - Kelly Oubre Jr. PF/SF depth SF1 · de Levy heat 🔥 · techo top5 45.4 · p90 39.7 · proy 22.8 · últimos: 30.6 (30m), 20.4 (29m), 34.9 (33m), 16.6 (26m)
+- **Jarrett Allen** CLE C (de Shalommeyer): Day-To-Day → **Out** · Knee · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Allen (knee) has been ruled out for Saturday's game against the Hornets, Chris Fedor of The Cleveland Plain Dealer reports.
+    - James Harden PG depth PG1 · de White · techo top5 74.7 · p90 57.0 · proy 38.9 · últimos: 47.5 (36m), 39.0 (36m), 32.6 (36m), 46.5 (36m)
+    - Donovan Mitchell PG/SF/SG depth SG1 · de Boozer Beater · techo top5 65.8 · p90 60.6 · proy 44.7 · últimos: 51.3 (37m), 40.1 (36m), 63.1 (35m), 44.6 (37m)
+    - Evan Mobley C/PF depth PF1 · de Brunson Burner · techo top5 61.2 · p90 53.8 · proy 40.0 · últimos: 36.2 (33m), 42.1 (34m), 51.0 (32m), 30.9 (34m)
+    - Peyton Watson PF/SF depth SF2 · LIBRE · techo top5 54.7 · p90 45.5 · proy 25.6 · últimos: 11.6 (23m), 28.0 (30m), 20.3 (28m), 30.9 (31m)
+    - Jaylon Tyson PF/SF/SG depth PF2 · LIBRE · techo top5 46.8 · p90 39.6 · proy 20.2 · últimos: 9.9 (17m)
 - **Kris Dunn** DEN PG/SG (LIBRE): sano → **Out** · Suspension · regreso est. 2027-01-03 (1 días, se pierde 1 juego, 1 de 2 esta semana). Dunn (suspension) won't play in Saturday's game versus the Knicks.
     - Nikola Jokić C depth C1 · de TIQUITI · techo top5 93.0 · p90 87.0 · proy 65.7 · últimos: 57.4 (30m), 47.4 (36m), 38.5 (30m)
     - Jamal Murray PG/SG depth PG1 · de LatinBet24 · techo top5 69.3 · p90 62.6 · proy 43.6 · últimos: 53.3 (37m), 45.3 (37m), 47.8 (37m)
     - Christian Braun SF/SG depth SG1 · de White · techo top5 41.9 · p90 36.5 · proy 27.1 · últimos: 24.8 (20m), 34.3 (35m), 34.2 (37m)
     - Cameron Johnson PF/SF/SG depth SF1 · de Shalommeyer · techo top5 41.8 · p90 36.4 · proy 25.1 · últimos: 12.6 (28m), 1.7 (25m), 50.0 (35m)
     - Tyus Jones PG depth PG4 · LIBRE · techo top5 25.3 · p90 19.3 · proy 10.3 · últimos: 0.0 (3m), 0.0 (3m)
+- **De'Andre Hunter** SAC PF/SF (LIBRE): Day-To-Day → **Out** · Hip · regreso est. 2027-01-03 (1 días, se pierde 1 juego, 1 de 2 esta semana). Soreness
+    - Malik Monk PG/SG depth SF2 · LIBRE · techo top5 46.4 · p90 34.2 · proy 21.2 · últimos: 10.9 (13m), 33.2 (28m), 15.2 (15m)
+    - Precious Achiuwa C/PF depth PF2 · de White · techo top5 56.1 · p90 40.7 · proy 23.0 · últimos: 18.5 (33m), 15.0 (21m), 6.0 (21m)
+    - Domantas Sabonis C/PF depth C1 · de Shalommeyer · techo top5 50.4 · p90 53.2 · proy 45.7 · últimos: 55.9 (29m), 18.2 (20m), 21.9 (15m)
+    - Zach LaVine SF/SG depth SG1 · de TIQUITI · techo top5 49.0 · p90 46.8 · proy 34.3 · últimos: 35.0 (36m), 13.0 (20m), 40.7 (36m)
+    - Maxime Raynaud C depth C2 · LIBRE · techo top5 48.6 · p90 42.8 · proy 17.6 · últimos: 16.5 (18m), 17.3 (22m), 18.9 (25m)
 - **Dailyn Swain** CHI PF/SF (LIBRE): sano → **Out** · Ankle · regreso est. 2027-01-04 (2 días, se pierde 1 juego, 1 de 1 esta semana). Sprain
-- **Ryan Kalkbrenner** CHA C (LIBRE): sano → **Out** · Thigh · regreso est. 2027-01-03 (1 días, se pierde 1 juego, 1 de 2 esta semana). Soreness
+- **Ryan Kalkbrenner** CHA C (LIBRE): sano → **Out** · Thigh · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Soreness
 - **Corey Kispert** ATL SF/SG (LIBRE): sano → **Out** · Personal · regreso est. 2027-01-04 (2 días, se pierde 1 juego, 1 de 1 esta semana). Kispert (personal) has been ruled out for Saturday's game against Dallas.
-- **Craig Porter Jr.** CLE PG/SG (LIBRE): sano → **Out** · Illness · regreso est. 2027-01-03 (1 días, se pierde 1 juego, 1 de 2 esta semana). Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.
+- **Landry Shamet** NYK SF/SG (LIBRE): Day-To-Day → **Out** · Shoulder · regreso est. 2027-01-04 (2 días, se pierde 1 juego, 1 de 1 esta semana). Soreness
+- **Craig Porter Jr.** CLE PG/SG (LIBRE): sano → **Out** · Illness · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Porter (illness) has been ruled out for Saturday's game at Charlotte, Chris Fedor of The Cleveland Plain Dealer reports.
 - **Paul George** BOS PF/SF/SG (de White): sano → **Day-To-Day** · Arm · regreso est. 2027-01-02 (0 días, se pierde 0 juegos, 0 de 1 esta semana). George stated his arm feels "fine" after exiting Friday's 121-107 win over Utah, Bobby Krivitsky of Forbes.com reports.
 - **Ja Morant** POR PG/SG (de Boozer Beater): sano → **Day-To-Day** · Illness · regreso est. 2027-01-02 (0 días, se pierde 0 juegos, 0 de 1 esta semana). Morant (illness) is listed as questionable for Saturday's game versus Boston.
 - **Paul Reed** DET C/PF (LIBRE): sano → **Day-To-Day** · Head · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Reed will not return to Friday's game against the Magic due to a head injury, Coty M. Davis of The Detroit News reports.
 - **Jalen Pickett** LAC PG/SG (LIBRE): sano → **Day-To-Day** · Calf · regreso est. 2027-01-03 (1 días, se pierde 0 juegos, 0 de 1 esta semana). Bruise
 
 ## Libres de la liga que ganan minutos hoy
-- **Peyton Watson** PF/SF · por la baja de Jarrett Allen · techo top5 54.7 · p90 45.5 · proy 25.6 · últimos: 11.6 (23m), 28.0 (30m), 20.3 (28m), 6.0 (14m)
-- **Jaylon Tyson** PF/SF/SG · por la baja de Jarrett Allen · techo top5 46.8 · p90 39.6 · proy 20.2 · últimos: 5.2 (8m)
+- **Peyton Watson** PF/SF · por la baja de Jarrett Allen · techo top5 54.7 · p90 45.5 · proy 25.6 · últimos: 11.6 (23m), 28.0 (30m), 20.3 (28m), 30.9 (31m)
+- **Maxime Raynaud** C · por la baja de De'Andre Hunter · techo top5 48.6 · p90 42.8 · proy 17.6 · últimos: 16.5 (18m), 17.3 (22m), 18.9 (25m)
+- **Jaylon Tyson** PF/SF/SG · por la baja de Jarrett Allen · techo top5 46.8 · p90 39.6 · proy 20.2 · últimos: 9.9 (17m)
+- **Malik Monk** PG/SG · por la baja de De'Andre Hunter · techo top5 46.4 · p90 34.2 · proy 21.2 · últimos: 10.9 (13m), 33.2 (28m), 15.2 (15m)
+- **Jarace Walker** PF/SF · por la baja de Pascal Siakam · techo top5 44.1 · p90 37.5 · proy 21.3 · últimos: 22.8 (23m), 8.0 (5m)
+- **Obi Toppin** PF/SF · por la baja de Pascal Siakam · techo top5 37.1 · p90 38.6 · proy 19.4 · últimos: 9.9 (17m), 23.8 (23m), 31.6 (21m), 15.3 (18m)
 - **Tyus Jones** PG · por la baja de Kris Dunn · techo top5 25.3 · p90 19.3 · proy 10.3 · últimos: 0.0 (3m), 0.0 (3m)
 
 ## Mejoran o regresan
@@ -49,11 +66,6 @@ Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T18:55:34Z)
     - pierde minutos: Jaylen Brown PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 25.1 (31m), 55.7 (37m), 43.3 (39m)
     - pierde minutos: Dominick Barlow C/PF depth PF2 · LIBRE · últimos: 14.3 (26m), 37.6 (29m), 14.6 (29m), 12.0 (19m)
     - pierde minutos: Tyrese Maxey PG/SG depth PG1 · de Shalommeyer · últimos: 70.0 (39m), 41.9 (23m), 56.0 (38m), 49.3 (35m)
-- Ace Bailey UTA (de Magic Wonder Year): Out → Day-To-Day
-    - pierde minutos: Lauri Markkanen C/PF/SF depth SF1 · de TIQUITI · últimos: 35.6 (37m), 45.3 (38m), 41.1 (35m), 21.4 (34m)
-    - pierde minutos: Keyonte George PG/SG depth PG1 · de Cooper Troopers · últimos: 30.6 (35m), 43.2 (38m), 41.3 (37m), 27.1 (28m)
-    - pierde minutos: Jaxson Hayes C/PF depth C2 · LIBRE · últimos: 22.7 (26m), 24.8 (27m)
-    - pierde minutos: Mo Bamba C depth C5 · LIBRE · últimos: 24.9 (28m), 23.3 (25m)
 - Jakob Poeltl TOR (de Levy heat 🔥): Out → Day-To-Day
     - pierde minutos: RJ Barrett PF/SF/SG depth SF1 · de Cooper Troopers · últimos: 45.3 (38m), 36.3 (36m), 49.0 (36m), 39.5 (26m)
     - pierde minutos: Allen Graves C/PF/SF depth PF2 · LIBRE · últimos: 20.4 (29m), 14.0 (18m), 13.9 (25m), 33.8 (31m)
@@ -71,9 +83,9 @@ Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T18:55:34Z)
     - pierde minutos: Stephon Castle PG/SF/SG depth SG1 · de Winning Time · últimos: 35.8 (28m), 41.2 (29m), 62.4 (35m)
 - Jaxson Hayes UTA (LIBRE): Out → Day-To-Day
     - pierde minutos: Mo Bamba C depth C5 · LIBRE · últimos: 24.9 (28m), 23.3 (25m)
-    - pierde minutos: Ace Bailey PF/SF/SG depth SF2 · de Magic Wonder Year · últimos: 29.8 (33m), 31.2 (32m), 23.3 (32m)
     - pierde minutos: Lauri Markkanen C/PF/SF depth SF1 · de TIQUITI · últimos: 35.6 (37m), 45.3 (38m), 41.1 (35m), 21.4 (34m)
     - pierde minutos: Keyonte George PG/SG depth PG1 · de Cooper Troopers · últimos: 30.6 (35m), 43.2 (38m), 41.3 (37m), 27.1 (28m)
+    - pierde minutos: Svi Mykhailiuk SF/SG depth SG2 · LIBRE · últimos: 9.0 (21m), 19.1 (28m), 42.7 (27m), 28.8 (29m)
 - Marcus Smart HOU (LIBRE): Out → Day-To-Day
     - pierde minutos: Fred VanVleet PG depth PG1 · de Magic Wonder Year · últimos: 18.5 (31m), 15.9 (30m), 12.7 (34m)
     - pierde minutos: Amen Thompson PG/SF/SG depth SG1 · de Levy heat 🔥 · últimos: 30.0 (32m), 37.6 (37m), 32.9 (38m), 37.1 (39m)
@@ -112,12 +124,13 @@ Cambios desde 2027-01-02T00:33:06Z (generado 2027-01-02T18:55:34Z)
 - Michael Porter Jr. NOP (de Brunson Burner): Day-To-Day → sano
 - Dejounte Murray PHX (de TIQUITI): Day-To-Day → sano
 - Zion Williamson NOP (de Shalommeyer): Day-To-Day → sano
+- OG Anunoby NYK (de Winning Time): Day-To-Day → sano
 - Saddiq Bey NOP (LIBRE): Day-To-Day → sano
 - Pelle Larsson MIA (LIBRE): Day-To-Day → sano
 - Jaylon Tyson CLE (LIBRE): Out → sano
-    - pierde minutos: Evan Mobley C/PF depth PF1 · de Brunson Burner · últimos: 36.2 (33m), 42.1 (34m), 51.0 (32m), 12.9 (14m)
-    - pierde minutos: Peyton Watson PF/SF depth SF2 · LIBRE · últimos: 11.6 (23m), 28.0 (30m), 20.3 (28m), 6.0 (14m)
-    - pierde minutos: James Harden PG depth PG1 · de White · últimos: 47.5 (36m), 39.0 (36m), 32.6 (36m), 29.0 (17m)
-    - pierde minutos: Donovan Mitchell PG/SF/SG depth SG1 · de Boozer Beater · últimos: 51.3 (37m), 40.1 (36m), 63.1 (35m), 7.7 (16m)
+    - pierde minutos: Evan Mobley C/PF depth PF1 · de Brunson Burner · últimos: 36.2 (33m), 42.1 (34m), 51.0 (32m), 30.9 (34m)
+    - pierde minutos: Donovan Mitchell PG/SF/SG depth SG1 · de Boozer Beater · últimos: 51.3 (37m), 40.1 (36m), 63.1 (35m), 44.6 (37m)
+    - pierde minutos: James Harden PG depth PG1 · de White · últimos: 47.5 (36m), 39.0 (36m), 32.6 (36m), 46.5 (36m)
+    - pierde minutos: Peyton Watson PF/SF depth SF2 · LIBRE · últimos: 11.6 (23m), 28.0 (30m), 20.3 (28m), 30.9 (31m)
 - Herbert Jones NOP (LIBRE): Day-To-Day → sano
 - Grant Williams CHA (LIBRE): Day-To-Day → sano
